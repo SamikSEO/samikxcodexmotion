@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eleven Seconds · A Three.js short</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 50% 34%,#32202c,#13101a 60%,#0c0910);color:#ffebce;margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;font-family:Arial,sans-serif}
+main{width:min(440px,95vw,calc((100dvh - 145px)*.5625));min-width:220px;margin:12px 0}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between}
+header{padding:0 2px 13px}h1{font:italic bold clamp(19px,3.1vh,29px) Georgia,serif;margin:0;letter-spacing:-.5px}
+small{font:bold 9px Arial,sans-serif;letter-spacing:2px;color:#efb578}
+#screen{position:relative;width:100%;aspect-ratio:9/16;box-shadow:0 18px 54px #0007;border:1px solid #d4aa742d;border-radius:8px;overflow:hidden;background:#0b0811;cursor:pointer}
+canvas{width:100%;height:100%;display:block}
+#poster{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 56%,#120c1e44);pointer-events:none}
+#poster i{display:grid;place-items:center;background:#170e19bf;color:#ffe4b3;border:1px solid #f7dc995c;width:64px;height:64px;font:25px Arial;padding-left:4px;border-radius:50%}
+#poster.hide{display:none}
+input{display:block;width:100%;margin:9px 0 7px;accent-color:#ffd092;height:12px;cursor:pointer}
+.bar{gap:10px;justify-content:flex-start}
+button{background:#ffffff09;border:1px solid #f5e2bf42;color:#ffedce;font:600 12px Arial;padding:7px 10px;border-radius:5px;cursor:pointer}
+button:hover,button:focus-visible{border-color:#e9c08b}
+#go{background:#ffe3b2;color:#241421;min-width:60px}
+#cc{margin-left:auto}#cc[aria-pressed=true]{color:#ffca87;border-color:#ecb268}
+time{font:11px monospace;color:#ecd9c4;white-space:nowrap}
+footer{padding:12px 2px 0;color:#ac9598;font:10px Arial;letter-spacing:.3px}
+@media(max-width:390px){.bar{gap:5px}button{padding:6px 7px}small{letter-spacing:1px}}
+</style></head>
+<body><main>
+<header><h1>Eleven Seconds</h1><small>ORIOLE</small></header>
+<div id="screen" title="Click to play or pause"><canvas id="movie" aria-label="A fictional 3D story of Tom at his neighborhood cinema"></canvas><div id="poster"><i>▶</i></div></div>
+<audio preload="auto" src="./score.mp3"></audio>
+<input type="range" id="seek" min="0" max="1487" step="1" value="0" aria-label="Film frame">
+<div class="bar"><button id="go">Play</button><time>0:00 / 1:02</time><button id="cc" aria-pressed="true" title="Toggle captions">CC</button><button id="sound">Mute</button></div>
+<footer><span>THREE.JS &nbsp; / &nbsp; 24 FPS</span><span id="read">FRAME 0000</span></footer>
+</main>
+<script type="module" src="./film.mjs"></script>
+<script>
+const el=id=>document.getElementById(id),au=document.querySelector('audio')
+let last=-1,shown=false
+window.titles=true
+function setFrame(f,force=false){
+ if(!window.film)return
+ f=Math.min(1487,Math.max(0,f))
+ if(f!==last||force){film.render(f/24);last=f;el('seek').value=f;el('read').textContent='FRAME '+String(f).padStart(4,'0')
+ document.querySelector('time').textContent=Math.floor(f/1440)+':'+String(Math.floor(f/24)%60).padStart(2,'0')+' / 1:02'}
+}
+function loop(){if(!au.paused){setFrame(Math.floor(au.currentTime*24));requestAnimationFrame(loop)}}
+function toggle(){if(!window.film)return;if(!au.paused)au.pause();else{if(au.currentTime>=61.91)au.currentTime=0;au.play()}}
+el('go').onclick=el('screen').onclick=toggle
+au.onplay=()=>{el('poster').classList.add('hide');el('go').textContent='Pause';loop()}
+au.onpause=()=>el('go').textContent='Play'
+au.onended=()=>{el('go').textContent='Replay';el('poster').classList.remove('hide');setFrame(0,true)}
+function seek(f){au.pause();f=Math.min(1487,Math.max(0,f));au.currentTime=f/24;el('poster').classList.add('hide');setFrame(f,true)}
+el('seek').oninput=e=>seek(Number(e.target.value))
+el('cc').onclick=()=>{window.titles=!window.titles;el('cc').setAttribute('aria-pressed',String(window.titles));setFrame(Math.max(last,0),true)}
+el('sound').onclick=()=>{au.muted=!au.muted;el('sound').textContent=au.muted?'Sound':'Mute'}
+addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();toggle()}if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(Math.max(last,0)+(e.key==='ArrowLeft'?-1:1))}})
+</script></body></html>

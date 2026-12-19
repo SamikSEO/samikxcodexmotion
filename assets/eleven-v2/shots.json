@@ -1,0 +1,151 @@
+{
+  "fps": 24,
+  "seconds": 62,
+  "frames": 1488,
+  "shots": [
+    {
+      "first": 0,
+      "name": "Friday",
+      "action": "Feed a cream ticket past two used stubs. Stamp at f16, retract the punch, accelerate into the perforation. Keep F6 and the price clear. Warm oak bounce.",
+      "until": 41
+    },
+    {
+      "first": 41,
+      "name": "The regular",
+      "action": "Cut from the punched circle to the pool of light above the audience. Rush down the seating axis, decelerate on the man in green. His eyes move before his head.",
+      "until": 118
+    },
+    {
+      "first": 118,
+      "name": "Witness",
+      "action": "Track right along the aisle as Mina looks left, then down at her watch. Her gold pins, name badge and red jacket distinguish her from Nell.",
+      "until": 156
+    },
+    {
+      "first": 156,
+      "name": "Start",
+      "action": "Fill the vertical frame with brass and red leather. Read zero. Let the watch click before the light changes.",
+      "until": 179
+    },
+    {
+      "first": 179,
+      "name": "Routine",
+      "action": "House lights drop over half a second. Tom folds at the waist and raises his hips, leaving the camera behind.",
+      "until": 216
+    },
+    {
+      "first": 216,
+      "name": "Spring",
+      "action": "Cut on the rising coat. The unloaded seat flips up, decelerates against its stop and rebounds. Match the low clack at 9.25 s.",
+      "until": 225
+    },
+    {
+      "first": 225,
+      "name": "Result",
+      "action": "Flash eleven on the same dial. Keep the number above the caption area.",
+      "until": 233
+    },
+    {
+      "first": 233,
+      "name": "Exit",
+      "action": "Follow Tom from behind as he crosses the bright doorway. Lock each planted foot in the aisle. Let the returning door finish his action.",
+      "until": 284
+    },
+    {
+      "first": 284,
+      "name": "Another night",
+      "action": "Start on Tom, reveal Mina standing behind him. She lowers herself into the next row. Travel past his near shoulder and pull focus to her glasses. House lights drop.",
+      "until": 348
+    },
+    {
+      "first": 348,
+      "name": "The announcement",
+      "action": "Cut on Mina’s listening pose. Climb toward the speaker, illuminate the pilot and let the grille hide the moving cone.",
+      "until": 408
+    },
+    {
+      "first": 408,
+      "name": "Listening",
+      "action": "Tom tracks the sound, raises his eyes, turns his head and holds. Cool screen fill against a warm hair rim. Stay close enough to see the pupils.",
+      "until": 479
+    },
+    {
+      "first": 479,
+      "name": "Plant",
+      "action": "The tin tilts in Tom’s hand. Two sweets roll together. The index arrives on the moving lid, the thumb opposes it. Catch and rebound at 21.60 s.",
+      "until": 534
+    },
+    {
+      "first": 534,
+      "name": "The voice",
+      "action": "Carry the announcement through the cut to the warm recording booth. Arc around the microphone. Give Nell a final eye shift after the last word.",
+      "until": 648
+    },
+    {
+      "first": 648,
+      "name": "Relationship",
+      "action": "Match Nell’s face to the photograph. Pull back until the two names and frame are legible. Allow the audience to read in the gap after the line.",
+      "until": 748
+    },
+    {
+      "first": 748,
+      "name": "Deadline",
+      "action": "Rain, reflected marquee and open doors. Push up to FINAL NIGHT. Bright wet exterior for a time jump.",
+      "until": 812
+    },
+    {
+      "first": 812,
+      "name": "Discovery",
+      "action": "Mina scans the monitor. Let the blue light replace the red auditorium glow. A slight lift of her eyes motivates the next insert.",
+      "until": 874
+    },
+    {
+      "first": 874,
+      "name": "Proof",
+      "action": "Start with the full archive. Slide in toward the gold eight-second tail, keeping the nineteen-second duration and edit point legible.",
+      "until": 959
+    },
+    {
+      "first": 959,
+      "name": "Playback",
+      "action": "Switch to Tom in headphones. His eyes wait for the sound. Keep the keyboard click, then leave space around the recording.",
+      "until": 1025
+    },
+    {
+      "first": 1025,
+      "name": "Sound bridge",
+      "action": "Recreate the old mint noise with the same red tin. Tighten the movement and return to the brass lid edge before the voice.",
+      "until": 1061
+    },
+    {
+      "first": 1061,
+      "name": "Unscripted",
+      "action": "Nell hears the rattle, turns away from the microphone and addresses Tom. Lift her chin on his name, dip on mints, smile through the final consonant.",
+      "until": 1158
+    },
+    {
+      "first": 1158,
+      "name": "Recognition",
+      "action": "Hold on the listener for three seconds. His eyes drop, glass over, then lift. Reintroduce piano here. Avoid explanatory narration.",
+      "until": 1228
+    },
+    {
+      "first": 1228,
+      "name": "Back in F6",
+      "action": "Pull back on Tom still seated, with his hands resting. Mina can see him from the next row. Establish the seat before cutting away.",
+      "until": 1277
+    },
+    {
+      "first": 1277,
+      "name": "One second more",
+      "action": "Show eleven. Let the clock pass to twelve at f1320. The expected hinge sound never comes.",
+      "until": 1355
+    },
+    {
+      "first": 1355,
+      "name": "Stay",
+      "action": "The projector engages. Start wide enough to show Tom still sitting. Move through the pool of blue light into a small smile, hold and fade from 60.91 s.",
+      "until": 1488
+    }
+  ]
+}

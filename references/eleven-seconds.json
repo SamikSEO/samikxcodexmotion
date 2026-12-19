@@ -1,0 +1,1112 @@
+{
+  "fps": 24,
+  "frames": 2304,
+  "aspect": [
+    9,
+    16
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "first": 0,
+      "until": 36,
+      "anchor": "box/ticket",
+      "vfov": 28.0,
+      "start": [
+        0.32,
+        14.0,
+        44.0
+      ],
+      "finish": [
+        0.17,
+        14.0,
+        44.0
+      ],
+      "move": [
+        0,
+        28
+      ],
+      "action": "A red-banded ticket for F6 already pokes out of the brass slot. A broad thumb traps it as the punch drops at +11. End on the round hole with a curled lip.",
+      "sound": "Dry click at +11, street rain below."
+    },
+    {
+      "id": 2,
+      "first": 36,
+      "until": 84,
+      "anchor": "house/tomChest",
+      "vfov": 42.0,
+      "start": [
+        1.22,
+        -14.0,
+        1.0
+      ],
+      "finish": [
+        2.7,
+        -14.0,
+        7.0
+      ],
+      "move": [
+        2,
+        39
+      ],
+      "action": "Tom rises into the light, coat catching the seat edge. The spring seat flips up after his weight clears. Behind him the audience settles.",
+      "sound": "Seat clack, then one faint metallic double tick."
+    },
+    {
+      "id": 3,
+      "first": 84,
+      "until": 132,
+      "anchor": "aisle/door",
+      "vfov": 45.0,
+      "start": [
+        3.7,
+        9.0,
+        12.0
+      ],
+      "finish": [
+        3.7,
+        9.0,
+        12.0
+      ],
+      "move": [
+        0,
+        0
+      ],
+      "action": "He walks left out of the dark auditorium. Mina steps back with the torch. He slips past her before she can speak.",
+      "sound": "Handle release. Light leaks in."
+    },
+    {
+      "id": 4,
+      "first": 132,
+      "until": 192,
+      "anchor": "house/rowF",
+      "vfov": 36.0,
+      "start": [
+        3.6,
+        -8.0,
+        9.0
+      ],
+      "finish": [
+        1.45,
+        -2.0,
+        3.0
+      ],
+      "move": [
+        3,
+        49
+      ],
+      "action": "Travel through two blurred seat backs to the vacant F6. All the other faces brighten as the feature starts. Cut on its brass numeral.",
+      "sound": "Feature fanfare behind a closed door."
+    },
+    {
+      "id": 5,
+      "first": 192,
+      "until": 240,
+      "anchor": "box/ticket",
+      "vfov": 28.0,
+      "start": [
+        0.22,
+        14.0,
+        44.0
+      ],
+      "finish": [
+        0.22,
+        14.0,
+        44.0
+      ],
+      "move": [
+        0,
+        0
+      ],
+      "action": "Three paid Fridays in one stable composition. Hard match changes at +16 and +32. Different cuff dampness, ticket dates and change. Same hole.",
+      "sound": "Three spaced clicks. No dissolve."
+    },
+    {
+      "id": 6,
+      "first": 240,
+      "until": 300,
+      "anchor": "box/tomEyes",
+      "vfov": 32.0,
+      "start": [
+        0.97,
+        8.0,
+        0.0
+      ],
+      "finish": [
+        0.58,
+        8.0,
+        0.0
+      ],
+      "move": [
+        5,
+        48
+      ],
+      "action": "A wet fringe over one temple. Eyes smile before the mouth. Tom nods to the cashier, thumb folding the ticket once below frame.",
+      "sound": "One small paper crease."
+    },
+    {
+      "id": 7,
+      "first": 300,
+      "until": 360,
+      "anchor": "aisle/track",
+      "vfov": 44.0,
+      "start": [
+        2.32,
+        -10.0,
+        2.0
+      ],
+      "finish": [
+        2.32,
+        -10.0,
+        2.0
+      ],
+      "move": [
+        0,
+        59
+      ],
+      "action": "Side track with Tom moving right at 1.15 m/s. Mina and her torch pass near lens. Keep his shoulders at the same height.",
+      "sound": "Soles change from tile to carpet."
+    },
+    {
+      "id": 8,
+      "first": 360,
+      "until": 420,
+      "anchor": "house/seatPair",
+      "vfov": 45.0,
+      "start": [
+        2.42,
+        -12.0,
+        14.0
+      ],
+      "finish": [
+        1.76,
+        -7.0,
+        8.0
+      ],
+      "move": [
+        0,
+        48
+      ],
+      "action": "Tom lowers the seat with his left palm before sitting. He sets a scuffed red tin in his lap with his right. F5 remains empty.",
+      "sound": "Hinge creak, cloth, two mints touch."
+    },
+    {
+      "id": 9,
+      "first": 420,
+      "until": 480,
+      "anchor": "house/tomEyes",
+      "vfov": 31.0,
+      "start": [
+        0.72,
+        5.0,
+        0.0
+      ],
+      "finish": [
+        0.47,
+        5.0,
+        0.0
+      ],
+      "move": [
+        4,
+        46
+      ],
+      "action": "He turns his better ear toward the speaker. At +26 two rows of bulbs dim, rear then front. The screen stays dark.",
+      "sound": "Room tone narrows. Leave air for the PA."
+    },
+    {
+      "id": 10,
+      "first": 480,
+      "until": 540,
+      "anchor": "house/speaker",
+      "vfov": 26.0,
+      "start": [
+        0.72,
+        -17.0,
+        -14.0
+      ],
+      "finish": [
+        0.47,
+        -17.0,
+        -14.0
+      ],
+      "move": [
+        0,
+        49
+      ],
+      "action": "Painted perforations, one missing screw, lint along the lower rim. The speaker sits high beside the unlit screen. Only a thin stripe of aisle light.",
+      "sound": "PA relay ticks at +0, a soft inhale at +7."
+    },
+    {
+      "id": 11,
+      "first": 540,
+      "until": 612,
+      "anchor": "house/tomEyes",
+      "vfov": 29.0,
+      "start": [
+        0.56,
+        -8.0,
+        1.0
+      ],
+      "finish": [
+        0.42,
+        -8.0,
+        1.0
+      ],
+      "move": [
+        5,
+        59
+      ],
+      "action": "His gaze stays level. A blink waits until the voice pauses. The warm light on the ear comes from the exit lamp.",
+      "sound": "Full announcement continues. No score."
+    },
+    {
+      "id": 12,
+      "first": 612,
+      "until": 672,
+      "anchor": "house/tin",
+      "vfov": 25.0,
+      "start": [
+        0.34,
+        18.0,
+        34.0
+      ],
+      "finish": [
+        0.19,
+        18.0,
+        30.0
+      ],
+      "move": [
+        3,
+        48
+      ],
+      "action": "His thumb is braced over the lid. Two fingertips curl under it to keep it quiet. Trace a worn silver crescent at one corner.",
+      "sound": "Velvet and a coat button. Suppress the rattle."
+    },
+    {
+      "id": 13,
+      "first": 672,
+      "until": 744,
+      "anchor": "house/tomEyes",
+      "vfov": 28.0,
+      "start": [
+        0.39,
+        0.0,
+        0.0
+      ],
+      "finish": [
+        0.39,
+        0.0,
+        0.0
+      ],
+      "move": [
+        0,
+        0
+      ],
+      "action": "Nell finishes. Tom mouths the last two words in time, almost invisibly. Hold until the relay drops. No feature light yet.",
+      "sound": "The entire PA interval is exactly 264 frames, ending before frame 744."
+    },
+    {
+      "id": 14,
+      "first": 744,
+      "until": 792,
+      "anchor": "aisle/minaChest",
+      "vfov": 38.0,
+      "start": [
+        1.52,
+        16.0,
+        1.0
+      ],
+      "finish": [
+        1.04,
+        16.0,
+        1.0
+      ],
+      "move": [
+        0,
+        36
+      ],
+      "action": "On the cut the seat starts to rise. A shoulder passes close left, uncovering Mina. She looks down at his stub, then follows his coat with her eyes. He is leaving again.",
+      "sound": "Spring seat rings offscreen."
+    },
+    {
+      "id": 15,
+      "first": 792,
+      "until": 852,
+      "anchor": "foyer/tomMina",
+      "vfov": 42.0,
+      "start": [
+        2.5,
+        3.0,
+        4.0
+      ],
+      "finish": [
+        1.98,
+        5.0,
+        4.0
+      ],
+      "move": [
+        0,
+        48
+      ],
+      "action": "She catches up in the lobby. Open hand toward the poster. His back foot stops first, shoulders still going.",
+      "sound": "Fan through the wall, key ring settles."
+    },
+    {
+      "id": 16,
+      "first": 852,
+      "until": 912,
+      "anchor": "foyer/tomEyes",
+      "vfov": 34.0,
+      "start": [
+        0.82,
+        -12.0,
+        1.0
+      ],
+      "finish": [
+        0.59,
+        -12.0,
+        1.0
+      ],
+      "move": [
+        6,
+        51
+      ],
+      "action": "Tom looks up toward the booth window before answering. His smile disappears on a breath. Leave headroom for his look.",
+      "sound": "His first line is conversational, almost embarrassed."
+    },
+    {
+      "id": 17,
+      "first": 912,
+      "until": 960,
+      "anchor": "foyer/photo",
+      "vfov": 26.0,
+      "start": [
+        0.56,
+        10.0,
+        0.0
+      ],
+      "finish": [
+        0.24,
+        10.0,
+        0.0
+      ],
+      "move": [
+        1,
+        37
+      ],
+      "action": "His bent finger touches a framed staff photograph. Move in until a younger Nell in a green uniform and a younger Tom fill frame.",
+      "sound": "One nail on glass."
+    },
+    {
+      "id": 18,
+      "first": 960,
+      "until": 1044,
+      "anchor": "memory/mic",
+      "vfov": 37.0,
+      "start": [
+        0.26,
+        8.0,
+        6.0
+      ],
+      "finish": [
+        1.58,
+        22.0,
+        0.0
+      ],
+      "move": [
+        0,
+        68
+      ],
+      "action": "Match circular reflection to microphone grille. Pull back to reveal Nell recording. Younger Tom is soft in the doorway, a red corner in his right pocket.",
+      "sound": "Booth fan, a breath. Leave the pocket unexplained."
+    },
+    {
+      "id": 19,
+      "first": 1044,
+      "until": 1116,
+      "anchor": "foyer/tomEyes",
+      "vfov": 33.0,
+      "start": [
+        0.66,
+        -12.0,
+        0.0
+      ],
+      "finish": [
+        0.48,
+        -12.0,
+        0.0
+      ],
+      "move": [
+        7,
+        58
+      ],
+      "action": "Back to Tom in exactly the earlier angle. His eyes remain on the picture. Bring Mina into focus behind his ear, head dipping once.",
+      "sound": "Let one quiet beat follow the line."
+    },
+    {
+      "id": 20,
+      "first": 1116,
+      "until": 1176,
+      "anchor": "front/sign",
+      "vfov": 48.0,
+      "start": [
+        8.6,
+        -21.0,
+        -7.0
+      ],
+      "finish": [
+        5.6,
+        -16.0,
+        -5.0
+      ],
+      "move": [
+        0,
+        51
+      ],
+      "action": "Rain on the marquee. The last letter slides into a rail reading FINAL SHOW FRIDAY. A worker on a step ladder provides scale.",
+      "sound": "Metal scrape carries across the cut."
+    },
+    {
+      "id": 21,
+      "first": 1176,
+      "until": 1224,
+      "anchor": "foyer/switch",
+      "vfov": 30.0,
+      "start": [
+        0.68,
+        18.0,
+        21.0
+      ],
+      "finish": [
+        0.31,
+        16.0,
+        21.0
+      ],
+      "move": [
+        0,
+        37
+      ],
+      "action": "A work glove labels the sound rack for removal. Mina sees an unplugged spare amp being wheeled away. Keep the active unit powered.",
+      "sound": "Cart wheel with one flat spot."
+    },
+    {
+      "id": 22,
+      "first": 1224,
+      "until": 1284,
+      "anchor": "booth/shelf",
+      "vfov": 38.0,
+      "start": [
+        1.64,
+        21.0,
+        3.0
+      ],
+      "finish": [
+        1.64,
+        -10.0,
+        3.0
+      ],
+      "move": [
+        0,
+        54
+      ],
+      "action": "Sweep along file boxes. Mina pulls the box matching the theatre crest and slides it against her hip. Rest against the shelf before changing grip.",
+      "sound": "Cardboard drag masks the cut."
+    },
+    {
+      "id": 23,
+      "first": 1284,
+      "until": 1344,
+      "anchor": "booth/drive",
+      "vfov": 28.0,
+      "start": [
+        0.42,
+        8.0,
+        41.0
+      ],
+      "finish": [
+        0.24,
+        8.0,
+        41.0
+      ],
+      "move": [
+        4,
+        50
+      ],
+      "action": "Mina opens a padded archive case. She lifts an old USB drive by its sides. A faded handwritten label reads HOUSE VOICE. Close on its nicked cap.",
+      "sound": "Cap snick replaces the punch sound."
+    },
+    {
+      "id": 24,
+      "first": 1344,
+      "until": 1392,
+      "anchor": "booth/keyboard",
+      "vfov": 33.0,
+      "start": [
+        0.58,
+        -12.0,
+        32.0
+      ],
+      "finish": [
+        0.35,
+        -12.0,
+        25.0
+      ],
+      "move": [
+        0,
+        37
+      ],
+      "action": "Connector meets its socket. A drive light pulses after insertion. Her free hand steadies the hub. Frame the connector side-on.",
+      "sound": "Soft detent, no fabricated computer alarm."
+    },
+    {
+      "id": 25,
+      "first": 1392,
+      "until": 1452,
+      "anchor": "booth/wave",
+      "vfov": 26.0,
+      "start": [
+        0.45,
+        7.0,
+        0.0
+      ],
+      "finish": [
+        0.24,
+        7.0,
+        0.0
+      ],
+      "move": [
+        2,
+        50
+      ],
+      "action": "Rack from her reflected eyes to the archived waveform. An eleven-second selection ends. A thin tail continues beyond the marker.",
+      "sound": "A few syllables of the approved take scrub past."
+    },
+    {
+      "id": 26,
+      "first": 1452,
+      "until": 1512,
+      "anchor": "booth/waveTrack",
+      "vfov": 28.0,
+      "start": [
+        0.18,
+        3.0,
+        0.0
+      ],
+      "finish": [
+        0.18,
+        3.0,
+        0.0
+      ],
+      "move": [
+        2,
+        49
+      ],
+      "action": "Track the cursor right across the thin gap to a second cluster of peaks. Keep the eleven-second marker visible at left until halfway.",
+      "sound": "A small digital click, then a double rattle on the headphones."
+    },
+    {
+      "id": 27,
+      "first": 1512,
+      "until": 1572,
+      "anchor": "booth/minaEyes",
+      "vfov": 29.0,
+      "start": [
+        0.55,
+        -5.0,
+        0.0
+      ],
+      "finish": [
+        0.35,
+        -5.0,
+        0.0
+      ],
+      "move": [
+        0,
+        43
+      ],
+      "action": "Her eyes stop scanning. Right brow lifts. She slips one headphone cup off and looks down through the booth glass. The connected player shows the eight-second clip as the shot ends.",
+      "sound": "We hear only headphone leakage. Preserve the words for Tom."
+    },
+    {
+      "id": 28,
+      "first": 1572,
+      "until": 1632,
+      "anchor": "house/rowF",
+      "vfov": 42.0,
+      "start": [
+        4.2,
+        1.0,
+        11.0
+      ],
+      "finish": [
+        2.05,
+        1.0,
+        6.0
+      ],
+      "move": [
+        0,
+        51
+      ],
+      "action": "Last Friday. House still empty. Mina brings Tom in before doors open, moving right. They approach F5 and F6. Ellipse on the seat lowering at the next cut.",
+      "sound": "Rain has stopped. Let the hall feel larger."
+    },
+    {
+      "id": 29,
+      "first": 1632,
+      "until": 1692,
+      "anchor": "house/seatPair",
+      "vfov": 36.0,
+      "start": [
+        1.85,
+        -10.0,
+        5.0
+      ],
+      "finish": [
+        1.57,
+        -10.0,
+        5.0
+      ],
+      "move": [
+        3,
+        48
+      ],
+      "action": "Mina offers the band, left cup first. Tom takes the band with both hands and seats both cups. She cues the final eight seconds on a small player.",
+      "sound": "A soft seal closes around the listener."
+    },
+    {
+      "id": 30,
+      "first": 1692,
+      "until": 1728,
+      "anchor": "house/tin",
+      "vfov": 27.0,
+      "start": [
+        0.3,
+        12.0,
+        38.0
+      ],
+      "finish": [
+        0.2,
+        12.0,
+        38.0
+      ],
+      "move": [
+        1,
+        28
+      ],
+      "action": "The red tin rests loose in his lap. His fingers have not moved when two mints rattle on the recording.",
+      "sound": "At +24 play the old two-note rattle dry and close."
+    },
+    {
+      "id": 31,
+      "first": 1728,
+      "until": 1776,
+      "anchor": "memory/tin",
+      "vfov": 27.0,
+      "start": [
+        0.2,
+        12.0,
+        38.0
+      ],
+      "finish": [
+        0.68,
+        12.0,
+        23.0
+      ],
+      "move": [
+        0,
+        40
+      ],
+      "action": "Match cut to younger fingers fumbling the pristine tin. Reveal the old coat. The lid has the same crescent, still shiny.",
+      "sound": "Nell inhales to speak. Old booth fan returns."
+    },
+    {
+      "id": 32,
+      "first": 1776,
+      "until": 1848,
+      "anchor": "memory/nellEyes",
+      "vfov": 32.0,
+      "start": [
+        0.93,
+        14.0,
+        0.0
+      ],
+      "finish": [
+        0.54,
+        14.0,
+        0.0
+      ],
+      "move": [
+        6,
+        55
+      ],
+      "action": "She glances past the mic toward Tom. Chin turns last. Keep the mic on frame left. A laugh interrupts her mock scolding.",
+      "sound": "Unprocessed outtake. She is talking to one person."
+    },
+    {
+      "id": 33,
+      "first": 1848,
+      "until": 1908,
+      "anchor": "house/tomEyes",
+      "vfov": 29.0,
+      "start": [
+        0.52,
+        -4.0,
+        1.0
+      ],
+      "finish": [
+        0.36,
+        -4.0,
+        1.0
+      ],
+      "move": [
+        2,
+        45
+      ],
+      "action": "Cut on his name. He lifts his eyes, lips part, left cheek starts to lift. The headphones stay put. Do not add a tear yet.",
+      "sound": "Her last word bridges the cut. Let her laugh run across his reaction."
+    },
+    {
+      "id": 34,
+      "first": 1908,
+      "until": 1980,
+      "anchor": "house/tomEyes",
+      "vfov": 29.0,
+      "start": [
+        0.36,
+        -4.0,
+        1.0
+      ],
+      "finish": [
+        0.36,
+        -4.0,
+        1.0
+      ],
+      "move": [
+        0,
+        0
+      ],
+      "action": "Continue the same shot without a cut. He tries to suppress a grin and fails. Give his jaw a small sideways release. Shoulders settle late.",
+      "sound": "Her laugh ends at the transition. Leave his smaller answering laugh exposed."
+    },
+    {
+      "id": 35,
+      "first": 1980,
+      "until": 2040,
+      "anchor": "house/seatPair",
+      "vfov": 40.0,
+      "start": [
+        1.74,
+        10.0,
+        3.0
+      ],
+      "finish": [
+        2.36,
+        12.0,
+        4.0
+      ],
+      "move": [
+        3,
+        51
+      ],
+      "action": "Mina watches the screen to give him privacy. He lifts the band and offers it back. Both wait before letting go.",
+      "sound": "End the archive room tone. No narration over the laugh."
+    },
+    {
+      "id": 36,
+      "first": 2040,
+      "until": 2088,
+      "anchor": "foyer/door",
+      "vfov": 40.0,
+      "start": [
+        2.4,
+        8.0,
+        4.0
+      ],
+      "finish": [
+        2.4,
+        8.0,
+        4.0
+      ],
+      "move": [
+        0,
+        0
+      ],
+      "action": "Latch retracts. A crowd crosses left to right. Wipe with one dark coat to return to the now full theatre.",
+      "sound": "Lobby chatter becomes a murmur."
+    },
+    {
+      "id": 37,
+      "first": 2088,
+      "until": 2136,
+      "anchor": "house/seatPair",
+      "vfov": 36.0,
+      "start": [
+        1.79,
+        -8.0,
+        4.0
+      ],
+      "finish": [
+        1.52,
+        -8.0,
+        4.0
+      ],
+      "move": [
+        2,
+        38
+      ],
+      "action": "Match the old sitting position. Now a folded stub lines the open tin. He offers Mina one. She takes a mint and leaves the lid open.",
+      "sound": "One little ping. A faint echo of the regular closing phrase."
+    },
+    {
+      "id": 38,
+      "first": 2136,
+      "until": 2196,
+      "anchor": "house/seatHinge",
+      "vfov": 29.0,
+      "start": [
+        0.54,
+        18.0,
+        3.0
+      ],
+      "finish": [
+        0.54,
+        18.0,
+        3.0
+      ],
+      "move": [
+        0,
+        0
+      ],
+      "action": "The neighboring seats shift. Wait on the spring under F6. It remains compressed. Hold the carpet dark until the cut.",
+      "sound": "Repeat the opening cue without the seat snap."
+    },
+    {
+      "id": 39,
+      "first": 2196,
+      "until": 2256,
+      "anchor": "house/tomEyes",
+      "vfov": 34.0,
+      "start": [
+        0.65,
+        0.0,
+        0.0
+      ],
+      "finish": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "move": [
+        9,
+        53
+      ],
+      "action": "Blue screen light reaches his eyes. He is still sitting there. Keep the empty air above his hair steady as he leans back.",
+      "sound": "Let the first chord come from the screen."
+    },
+    {
+      "id": 40,
+      "first": 2256,
+      "until": 2304,
+      "anchor": "house/tin",
+      "vfov": 27.0,
+      "start": [
+        0.32,
+        14.0,
+        44.0
+      ],
+      "finish": [
+        0.17,
+        14.0,
+        44.0
+      ],
+      "move": [
+        0,
+        39
+      ],
+      "action": "Tom tips the open tin slightly. One mint rolls until it catches on the torn lip of the punched ticket inside. Match the opening shape and position.",
+      "sound": "One tick at +39. Hold the last eight frames. Loop to the punch."
+    }
+  ],
+  "voice": [
+    {
+      "first": 4,
+      "until": 80,
+      "voice": "Narrator",
+      "text": "Every Friday, Tom spent eight dollars at the movies."
+    },
+    {
+      "first": 85,
+      "until": 189,
+      "voice": "Narrator",
+      "text": "And every Friday, he walked out before the picture started."
+    },
+    {
+      "first": 195,
+      "until": 295,
+      "voice": "Narrator",
+      "text": "Two years. Same ticket window. Same seat. F six."
+    },
+    {
+      "first": 301,
+      "until": 416,
+      "voice": "Narrator",
+      "text": "Mina, the new usher, timed him from lights down to seat up."
+    },
+    {
+      "first": 424,
+      "until": 469,
+      "voice": "Narrator",
+      "text": "Eleven seconds."
+    },
+    {
+      "first": 492,
+      "until": 535,
+      "voice": "Nell · PA",
+      "text": "Good evening, everyone."
+    },
+    {
+      "first": 544,
+      "until": 610,
+      "voice": "Nell · PA",
+      "text": "Please switch off your phones,"
+    },
+    {
+      "first": 615,
+      "until": 674,
+      "voice": "Nell · PA",
+      "text": "unwrap your sweets,"
+    },
+    {
+      "first": 680,
+      "until": 737,
+      "voice": "Nell · PA",
+      "text": "and enjoy tonight’s picture."
+    },
+    {
+      "first": 749,
+      "until": 793,
+      "voice": "Narrator",
+      "text": "That was it. He was gone."
+    },
+    {
+      "first": 806,
+      "until": 848,
+      "voice": "Mina",
+      "text": "Don’t you like the films?"
+    },
+    {
+      "first": 859,
+      "until": 906,
+      "voice": "Tom",
+      "text": "I come for the lady."
+    },
+    {
+      "first": 916,
+      "until": 1031,
+      "voice": "Narrator",
+      "text": "He pointed to a photograph of Nell, who’d managed the place for thirty years."
+    },
+    {
+      "first": 1045,
+      "until": 1112,
+      "voice": "Narrator",
+      "text": "His wife. She’d died two years earlier."
+    },
+    {
+      "first": 1120,
+      "until": 1222,
+      "voice": "Narrator",
+      "text": "The cinema was closing Friday. They’d already sold the speakers."
+    },
+    {
+      "first": 1229,
+      "until": 1339,
+      "voice": "Narrator",
+      "text": "Mina spent all night going through boxes in the projection booth."
+    },
+    {
+      "first": 1346,
+      "until": 1393,
+      "voice": "Narrator",
+      "text": "She found the original recording."
+    },
+    {
+      "first": 1402,
+      "until": 1449,
+      "voice": "Narrator",
+      "text": "It ran for nineteen seconds."
+    },
+    {
+      "first": 1458,
+      "until": 1513,
+      "voice": "Narrator",
+      "text": "Somebody had cut off the last eight."
+    },
+    {
+      "first": 1517,
+      "until": 1566,
+      "voice": "Narrator",
+      "text": "She listened to them twice."
+    },
+    {
+      "first": 1576,
+      "until": 1685,
+      "voice": "Narrator",
+      "text": "On Friday, before the doors opened, she put those eight seconds in Tom’s hands."
+    },
+    {
+      "first": 1716,
+      "until": 1736,
+      "voice": "FX",
+      "text": "Two mints rattle on the old recording."
+    },
+    {
+      "first": 1738,
+      "until": 1772,
+      "voice": "Nell · outtake",
+      "text": "Oh, for goodness’ sake,"
+    },
+    {
+      "first": 1777,
+      "until": 1857,
+      "voice": "Nell · outtake",
+      "text": "I can hear those mints from here, Tom."
+    },
+    {
+      "first": 1857,
+      "until": 1908,
+      "voice": "FX",
+      "text": "Nell breaks into a real laugh. A chair squeaks. The archive ends."
+    },
+    {
+      "first": 1908,
+      "until": 1979,
+      "voice": "FX",
+      "text": "Tom catches his breath, then laughs back. Give him time."
+    },
+    {
+      "first": 1987,
+      "until": 2080,
+      "voice": "Narrator",
+      "text": "He’d heard the announcement a hundred times. He’d forgotten how she laughed."
+    },
+    {
+      "first": 2095,
+      "until": 2152,
+      "voice": "Narrator",
+      "text": "That night, the lights went down."
+    },
+    {
+      "first": 2156,
+      "until": 2186,
+      "voice": "Narrator",
+      "text": "Eleven seconds."
+    },
+    {
+      "first": 2202,
+      "until": 2260,
+      "voice": "Narrator",
+      "text": "Twelve. Tom stayed."
+    }
+  ]
+}

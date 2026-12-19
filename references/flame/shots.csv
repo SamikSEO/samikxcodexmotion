@@ -1,0 +1,35 @@
+shot,title,purpose,start_frame_0,end_exclusive_0,sample_frame_0,start_s,duration_s,lens_mm,vfov_deg,focus_start_m,focus_last_m
+1,A copper penny,Establish the price through finger pressure,0,42,17,0.000,1.750,57.0,35.1,0.371,0.46
+2,The trade,Establish both sides of the counter,42,91,77,1.750,2.042,46.0,42.7,1.774,2.827
+3,A request,Lead a request with the raised object,91,166,133,3.792,3.125,53.0,37.5,1.103,0.996
+4,The refusal,Let the listener decide before moving,166,190,174,6.917,1.000,57.0,35.1,0.886,0.792
+5,Out of reach,Close fingers in sequence before moving the wax,190,249,200,7.917,2.458,63.0,31.9,0.807,0.658
+6,A price,Point on the first price,249,305,264,10.375,2.333,51.0,38.9,1.264,1.103
+7,Twice,Tighten the angle on the second price,305,356,324,12.708,2.125,56.0,35.6,0.777,0.855
+8,Disbelief,Let the smile disappear,356,387,371,14.833,1.292,58.0,34.5,0.849,0.761
+9,Crossing,Track planted strides through depth,387,445,424,16.125,2.417,39.0,49.6,2.935,2.305
+10,The chapel,Reveal the destination ahead of the walk,445,489,478,18.542,1.833,29.0,63.7,3.76,4.358
+11,Welcome,Lower gaze before reaching,489,540,524,20.375,2.125,50.0,39.6,2.161,1.771
+12,First light,Show the light pass between wicks,540,578,549,22.500,1.583,60.0,33.4,0.467,0.347
+13,Relief,Hold the first relieved smile,578,610,595,24.083,1.333,52.0,38.2,0.878,0.955
+14,Loose hinge,Reveal the hinge before the gust,610,663,635,25.417,2.208,43.0,45.4,1.737,1.136
+15,The gust,Read the flinch through eyes and shoulders,663,694,680,27.625,1.292,52.0,38.2,1.193,1.37
+16,Extinguished,Follow the flame sideways into smoke,694,749,713,28.917,2.292,64.0,31.4,0.436,0.567
+17,Three hundred,Pull back to show unused abundance,749,818,791,31.208,2.875,43.0,45.4,2.098,2.77
+18,Alone,Let the silent face carry the cost,818,893,848,34.083,3.125,58.0,34.5,1.224,0.909
+19,The journey home,Change travel direction on the return,893,944,922,37.208,2.125,47.0,41.9,1.349,1.261
+20,Window,Isolate the dark window,944,981,967,39.333,1.542,49.0,40.3,2.62,1.738
+21,Doubt,Hold a glance and a blink,981,1013,995,40.875,1.333,54.0,36.9,0.873,0.755
+22,Turn,Lead the pivot with the eyes,1013,1045,1037,42.208,1.333,47.0,41.9,1.217,1.114
+23,Return,Reestablish both people and the counter,1045,1073,1063,43.542,1.167,46.0,42.7,2.653,1.806
+24,The gift,Let the practical light change the room,1073,1119,1094,44.708,1.917,60.0,33.4,0.467,0.347
+25,In debt,Hold the softened question,1119,1180,1140,46.625,2.542,57.0,35.1,1.215,0.972
+26,An answer,Look down before answering,1180,1254,1235,49.167,3.083,55.0,36.2,1.035,0.938
+27,Two flames,Hold both lights as the answer,1254,1278,1266,52.250,1.000,46.0,42.7,2.435,2.758
+28,A new customer,Introduce a new customer with a distinct face,1278,1304,1288,53.250,1.083,51.0,38.9,0.891,0.787
+29,The penny returns,Reverse the direction of the original payment,1304,1358,1351,54.333,2.250,57.0,35.1,0.372,0.448
+30,"Keep it, lad",Cut back to the giver mid-line,1358,1375,1365,56.583,0.708,54.0,36.9,1.009,0.956
+31,Passing the flame,Prove the transfer at the wicks,1375,1392,1386,57.292,0.708,55.0,36.2,0.664,0.591
+32,Free,Finish on the speaker’s expression,1392,1421,1397,58.000,1.208,59.0,33.9,1.059,0.983
+33,What the boy saw,Hold the recipient’s smile,1421,1440,1433,59.208,0.792,54.0,36.9,0.965,1.059
+34,Pass it on,Resolve the visual motif under the moral,1440,1560,1529,60.000,5.000,48.0,41.1,0.835,1.159
