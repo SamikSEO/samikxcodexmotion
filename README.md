@@ -8,11 +8,11 @@ Place this repository in your Codex skills directory under `samikxcodexmotion`, 
 
 Invoke the skill with `$samikxcodexmotion`. Add a story or a creative brief when you're ready to start a production.
 
-## Preferred direction
+## Default quality benchmark
 
-[The Price of a Flame](references/flame/direction.md) sets the default for character performance, shot design, sound, pacing and cover art. Each new brief can override these choices.
+Use the [Zelva benchmark and review workflow](references/zelva-quality.md) for acting, staging, timing, camera, lighting and finish. The reference video stays local. Follow the guide to verify your copy. Use [The Price of a Flame](references/flame/direction.md) for story structure and continuity only.
 
-- [65-second reference film](references/flame/motion.mp4)
+- [65-second continuity example](references/flame/motion.mp4)
 - [Shot overview](references/flame/overview.jpg) and [34-shot camera and timing table](references/flame/shots.csv)
 - [Vertical cover](references/flame/cover.jpg)
 
