@@ -1,6 +1,6 @@
-# Preferred direction for SamikXCodexmotion
+# The Price of a Flame | Story and continuity archive
 
-Use the 65-second director’s cut of *The Price of a Flame* as the user's style reference. Keep the identity of a returning cast. For a new story, invent characters, setting, decisive action and palette accents that serve that story. The current brief takes priority.
+Use this film for narrative structure and continuity only. Apply the [Zelva benchmark](../zelva-quality.md) for quality decisions. Keep the identity of a returning cast. For a new story, invent characters, setting, decisive action and palette accents that serve that story. The current brief takes priority.
 
 ## Find the right example
 

@@ -47,7 +47,7 @@ Before delivery, compare full-speed motion with the intended reference beat, ins
 
 ## The Price of a Flame
 
-Use the [65-second director’s cut](flame/direction.md) as the current performance reference. It uses a skinned Blender cast, custom illustrated 3D heads, animated mouth interiors, joint-bound hand details and a separate ink and compositing pass. Compare shots 3–7 with 24–27 to see how the same people change their gaze, grip and delivery across the reversal. Shots 29–33 pair the returned coin with the speaker, the transfer and the recipient’s response.
+Use the [65-second director’s cut](flame/direction.md) as a continuity example. Evaluate performance against the [Zelva benchmark](zelva-quality.md). It uses a skinned Blender cast, custom illustrated 3D heads, animated mouth interiors, joint-bound hand details and a separate ink and compositing pass. Compare shots 3–7 with 24–27 to see how the same people change their gaze, grip and delivery across the reversal. Shots 29–33 pair the returned coin with the speaker, the transfer and the recipient’s response.
 
 ### Earlier versions
 

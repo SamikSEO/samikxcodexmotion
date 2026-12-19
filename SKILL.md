@@ -1,17 +1,17 @@
 ---
 name: samikxcodexmotion
-description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcode animation requests, the preferred style of The Price of a Flame, Zelva-inspired storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
+description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcode animation requests, Zelva as the default quality benchmark, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
 ---
 
 # SamikXCodexmotion
 
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
-## Preferred style
+## Default quality benchmark
 
-Use the entire director’s cut of *The Price of a Flame* and its cover as the user's default style when directing, prompting, rendering or revising a narrative short or its thumbnail. Read [preferred direction](references/flame/direction.md) and inspect the relevant local examples. Interpret “my preferred style” and “my preferred shot” in this context. Choose the example that fits the action. A specific brief or approved design takes priority.
+Read [Zelva quality and review](references/zelva-quality.md) first for narrative film work. The attached Zelva short is the default quality benchmark, including when the user says “my preferred style” or invokes this skill alone. Study its acting, camera timing, lighting and finish before choosing assets. Preserve the specific brief and approved character identities. Use [The Price of a Flame](references/flame/direction.md) only for story structure, returning cast and continuity. Never inherit its rig limitations, pacing or framing as a quality target.
 
-Carry the inked 3D faces, precise speech and hand contact, restrained weight shifts, motivated camera movement, warm and cool lighting, sound, captions and visual payoff into original stories. Plan the object, the decision and the reaction together. Use the close two-shot around the shared object for suitable covers. Adapt the story, cast, locations, runtime and deliverables to the request. The older examples below support technique and implementation.
+Coordinate Rea Video for reference analysis, Lemo-Opuscar for direction when enabled, Blender for performance, Earshot for sound and the inspection skills for acceptance. Keep moving inked characters, believable environments, tactile contact and a visible payoff. Compare each critical action against the reference and the previous take. Fix regressions and retest before approval. For covers check silhouette, expression and focal hierarchy at thumbnail size.
 
 ## Default direction for narrative animation
 
