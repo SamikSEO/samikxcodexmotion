@@ -2,7 +2,11 @@
 
 Keep the Cinematic Edition master and all approved identities intact. These are candidates, not approved replacements. Consult assets/acting/cast.csv and assets/acting/takes.csv during cast and action selection after intake. Use only the relevant resources. Skip generation for setup checks. Resolve scripts from the main skill root.
 
-## Cast and speech
+## Current cast and speech
+
+Use [Portrait direction](portrait-direction.md) and scripts/portraits.py first. For a new performance use scripts/portrait_actor.py. Do not substitute the earlier builder if a portrait fails validation. Restore the verified scene or follow the quality-preserving fallback process. The old five studies and reel commands below are explicitly requested legacy diagnostics only.
+
+## Legacy v1 cast and speech
 
 There are twenty Studio52 variants derived from six adult mesh families, with geometry edits, acting notes and 52 bones. Match the approved silhouette and reference first. Generate a missing cast member with the following command, using a new project-local directory. Omit --actor only when building the whole series.
 

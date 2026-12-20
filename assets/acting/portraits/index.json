@@ -1,0 +1,162 @@
+{
+  "Nella": {
+    "collection": "Nella-Portrait",
+    "objects": 156,
+    "bones": 52,
+    "role": "botanist",
+    "habit": "searches before answering",
+    "sha256": "d86db9adf18babf0dc6115cb4ebdb700e434febba65d09973e4d56f2a89488b2"
+  },
+  "Oren": {
+    "collection": "Oren-Portrait",
+    "objects": 80,
+    "bones": 52,
+    "role": "station keeper",
+    "habit": "holds a breath before speaking",
+    "sha256": "384ef639df653635a42b2eaa5b873515820283965aca19166d717b7a89307cdb"
+  },
+  "Ruth": {
+    "collection": "Ruth-Portrait",
+    "objects": 106,
+    "bones": 52,
+    "role": "bookbinder",
+    "habit": "looks down then draws a breath",
+    "sha256": "3473650ecbc3c5bc88d0abf4ec6e7fd87618387e703dd53c1f51cb2140797ab9"
+  },
+  "Silas": {
+    "collection": "Silas-Portrait",
+    "objects": 110,
+    "bones": 52,
+    "role": "lantern maker",
+    "habit": "checks a fingertip before smiling",
+    "sha256": "9af7ebe5af8c389d49a3544db0d079590889d458312ddb4f63cf8a36128141e2"
+  },
+  "Mae": {
+    "collection": "Mae-Portrait",
+    "objects": 99,
+    "bones": 52,
+    "role": "watchmaker",
+    "habit": "answers with her left brow",
+    "sha256": "5181525b9b576a854c8039694f41b081947483e55a0740d050ccd15513e9ceb0"
+  },
+  "Amir": {
+    "collection": "Amir-Portrait",
+    "objects": 96,
+    "bones": 52,
+    "role": "cartographer",
+    "habit": "turns only after a glance",
+    "sha256": "58f5a95b99606732edf901da9b9c122a528a1ba647069be8a88ffab2cefe8a24"
+  },
+  "Coral": {
+    "collection": "Coral-Portrait",
+    "objects": 116,
+    "bones": 52,
+    "role": "archivist",
+    "habit": "presses lips before disagreement",
+    "sha256": "b06b34ce82764d3dcdafcc7e06aa4a1f0aacbf5790afd9c4e69cbbd98da73db9"
+  },
+  "Bram": {
+    "collection": "Bram-Portrait",
+    "objects": 161,
+    "bones": 52,
+    "role": "boatwright",
+    "habit": "settles on his heels",
+    "sha256": "fb823495913e42691ab902fea3274cee383d8ee624900fa40f8597856a8fecf3"
+  },
+  "Ada": {
+    "collection": "Ada-Portrait",
+    "objects": 100,
+    "bones": 52,
+    "role": "midwife",
+    "habit": "softens her eyes first",
+    "sha256": "e980b33d64e4dd0d261a06ab910f9596543709b1b2d8a7553a8b2a28a9cebfee"
+  },
+  "Kito": {
+    "collection": "Kito-Portrait",
+    "objects": 90,
+    "bones": 52,
+    "role": "messenger",
+    "habit": "scans both exits",
+    "sha256": "5b455a3464a214dae7d83b39ba76082f5c8b519477eff71f28a2d48ac5c2b777"
+  },
+  "Bea": {
+    "collection": "Bea-Portrait",
+    "objects": 99,
+    "bones": 52,
+    "role": "candle seller",
+    "habit": "tilts toward the customer",
+    "sha256": "a9d809b3420641021018eff71d10dc643e2d9891e546b33e2aaa0ac69f4fd7bb"
+  },
+  "Hari": {
+    "collection": "Hari-Portrait",
+    "objects": 132,
+    "bones": 52,
+    "role": "carver",
+    "habit": "rubs a thumb against the grain",
+    "sha256": "6fb1add02c826db357eaae82212b435d2891a6b77db98ebc780d9e8b1a86f0de"
+  },
+  "Alba": {
+    "collection": "Alba-Portrait",
+    "objects": 110,
+    "bones": 52,
+    "role": "choirmaster",
+    "habit": "raises her chin before an entrance",
+    "sha256": "dec015ea07507b14ace56ac8cc2bafa41e2f38341fd166880c5e1f36d066fbf1"
+  },
+  "Tomas": {
+    "collection": "Tomas-Portrait",
+    "objects": 111,
+    "bones": 52,
+    "role": "teacher",
+    "habit": "measures pauses with a blink",
+    "sha256": "8d3cbc12b07246c687d173294d675f6f6470f22044492bdf8230978b641a032b"
+  },
+  "Edith": {
+    "collection": "Edith-Portrait",
+    "objects": 154,
+    "bones": 52,
+    "role": "station vendor",
+    "habit": "leans away from a lie",
+    "sha256": "a9525af9dae4ea0528e0903be947643f52ba6c424099054bc3f7254eeac234ae"
+  },
+  "Idris": {
+    "collection": "Idris-Portrait",
+    "objects": 122,
+    "bones": 52,
+    "role": "interpreter",
+    "habit": "checks the other speaker first",
+    "sha256": "0863b9056d7eed25e7583ff1eea2dbedf8371b34fdc00dd1244a88fe2d76f2af"
+  },
+  "Lin": {
+    "collection": "Lin-Portrait",
+    "objects": 123,
+    "bones": 52,
+    "role": "courier",
+    "habit": "leads a turn with her eyes",
+    "sha256": "79a6206aadeda7d653d502e102fd57780295cba11039a0426b9ffa5028324b06"
+  },
+  "Dev": {
+    "collection": "Dev-Portrait",
+    "objects": 114,
+    "bones": 52,
+    "role": "baker",
+    "habit": "shifts his jaw when thinking",
+    "sha256": "8c85cc798694ef5a5b8976877fb7881ecafe990da5dceedb0232e412c87ec515"
+  },
+  "Iris": {
+    "collection": "Iris-Portrait",
+    "objects": 96,
+    "bones": 52,
+    "role": "tailor",
+    "habit": "holds a glance across the table",
+    "sha256": "0df478712bc6eb414844170901bf86e36e3a5bb94812cf44f4d5686b746fb922"
+  },
+  "Anton": {
+    "collection": "Anton-Portrait",
+    "objects": 103,
+    "bones": 52,
+    "role": "retired conductor",
+    "habit": "leans forward to listen",
+    "sha256": "2e6a6a12a7cd1836c5c8550df59f77f88217db1ed1d6377ec1ac97632e6d1c71"
+  }
+}

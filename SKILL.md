@@ -7,6 +7,10 @@ description: "Select Lemo scenic references and ambience before writing tailored
 
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
+## Default character standard
+
+On every invocation apply [Portrait direction](references/portrait-direction.md) to character choices, Flow prompts, Blender work and handoffs. Use the bundled Portrait cast, Mae’s face and hair detailing, individualized acting, evaluated grips and the ink and grade passes for new character work. This supersedes the old v1 cast and the earlier film’s character defaults for new identities only. Preserve approved returning characters. Use the Cinematic Edition for scene direction and continuity. Keep the Flow-first order. No demo or reel unless requested.
+
 ## Automatic fallback and quality control
 
 Follow [automatic fallback](references/fallback.md) before any production setup, any provider substitution and any retry. After upload run scripts/fallback.py for the actual job before invoking installers. A no-install instruction overrides every setup recipe. For unavailable, restricted, incompatible or failed tools select a permitted alternative automatically, provision only when authorized and validate the affected shots against the same approved standard. Never change a required native format or sign off a regression. Continue independent work while a critical stage is on hold.
