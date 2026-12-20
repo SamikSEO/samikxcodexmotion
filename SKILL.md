@@ -7,9 +7,13 @@ description: "Select Lemo scenic references and ambience before writing tailored
 
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
+## Automatic fallback and quality control
+
+Follow [automatic fallback](references/fallback.md) before any production setup, any provider substitution and any retry. After upload run scripts/fallback.py for the actual job before invoking installers. A no-install instruction overrides every setup recipe. For unavailable, restricted, incompatible or failed tools select a permitted alternative automatically, provision only when authorized and validate the affected shots against the same approved standard. Never change a required native format or sign off a regression. Continue independent work while a critical stage is on hold.
+
 ## Flow handoff
 
-Before writing any Flow prompt, silently follow [scene selection and automatic setup](references/automatic-direction.md). Use the bundled Lemo catalogue to choose and inspect scene references, lock ambience, then start the [Flow guide and upload workflow](references/flow-first.md). Give the user tailored copy-ready prompts for the cast, set, ambience, contact props and a finished keyframe before asking for uploads. With sheets already present, acknowledge coverage and continue in the same turn. For production after upload, check and install missing bundled skills with scripts/production_setup.py, then use them directly. Provision and verify the required production integrations via scripts/integrate.py, following the scene plan. The guide changes intake only. Preserve all quality tests below.
+Before writing any Flow prompt, silently follow [scene selection and automatic setup](references/automatic-direction.md). Use the bundled Lemo catalogue when permitted, otherwise original direction, to choose and inspect scene references, lock ambience, then start the [Flow guide and upload workflow](references/flow-first.md). Give the user tailored copy-ready prompts for the cast, set, ambience, contact props and a finished keyframe before asking for uploads. With sheets already present, acknowledge coverage and continue in the same turn. For production after upload, check bundled skills with scripts/production_setup.py. Apply the fallback decision before installing any missing skills or using scripts/integrate.py. Use the selected tools directly. The guide changes intake only. Preserve all quality tests below.
 
 ## Default style and reuse
 

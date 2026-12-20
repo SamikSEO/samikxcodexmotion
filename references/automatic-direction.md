@@ -4,6 +4,8 @@ Run this workflow from the main skill folder. The user can invoke either name al
 
 ## Before the first Flow prompt
 
+If the catalogue is missing, excluded or invalid, use [original scene direction](fallback.md) from the brief and approved references. Skip catalogue search and poster review in that case. Retain the scene record and Flow guide.
+
 1. Read the story, supplied frames and approved references. For a bare invocation use the worked example in flow-first.md and label the result an example. Extract place, era, interior or exterior, weather, time, emotional turn, material and action. Translate just those cues to English locally for ranking. Keep the answer in the user's language.
 2. Run Python 3.10+ locally. Pass the cues as one literal argument, never executable user text. For instance
 
@@ -16,13 +18,14 @@ Run this workflow from the main skill folder. The user can invoke either name al
 
 ## After upload or a request to produce
 
-Run the companion setup in flow-first.md. Then select only the tools required by the brief. For a new narrative film start with shots and opus, adding relevant tokens below. For a narrow task select only its row. Do this directly without asking the user to name skills. Use the same ZELVA_TOOLS value for setup, search and production. Run, for example
+Apply [automatic fallback](fallback.md) first. Select only the tools required by the brief, including any host, animation and sound needs absent from the scene suggestions. The after_upload field is a read-only planning command. Check the plan before companion setup in flow-first.md. An unresolved tool never authorizes installation. For a new narrative film start with shots and opus, adding relevant tokens below. For a narrow task select only its row. Do this directly without asking the user to name skills. Use the same ZELVA_TOOLS value for setup, search and production. Run, for example
 
-    python scripts/integrate.py shots opus beats --install --verify
+    python scripts/fallback.py shots opus beats
+    python scripts/integrate.py shots opus beats --verify
     python scripts/studio_tools.py shot close --limit 3
     python scripts/studio_tools.py reference cinematic --limit 3
 
-Use Python, Git for source downloads, Node with npm for JS runtimes, uv or Python venv with pip for audio and editing. Resolve existing installs first. If needed install missing prerequisites through approved platform installers within permissions. Never silently obtain elevated access, activate paid services, enable a host bridge, or alter a user's existing project dependencies. Honor the host's installation approvals. Existing tool directories are preserved. Use a writable fresh ZELVA_TOOLS if an existing partial setup cannot be repaired safely. The default on Windows is ~/AppData/Local/CodexVideoTools/zelva-integrations and elsewhere ~/.local/share/SamikStudio/tools. Python environments use Scripts/python.exe on Windows and bin/python on macOS or Linux.
+Run the verification example only for selected installed tools. For missing tools follow the authorized provisioning path in fallback.md and rerun the planner with failed options excluded. Use Python, Git for source downloads, Node with npm for JS runtimes, uv or Python venv with pip for audio and editing. Resolve existing installs first. If needed install missing prerequisites through approved platform installers within permissions. Never silently obtain elevated access, activate paid services, enable a host bridge, or alter a user's existing project dependencies. Honor the host's installation approvals. Existing tool directories are preserved. Use a writable fresh ZELVA_TOOLS if an existing partial setup cannot be repaired safely. The default on Windows is ~/AppData/Local/CodexVideoTools/zelva-integrations and elsewhere ~/.local/share/SamikStudio/tools. Python environments use Scripts/python.exe on Windows and bin/python on macOS or Linux.
 
 | Token | Trigger and action |
 |---|---|

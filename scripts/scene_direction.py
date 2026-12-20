@@ -63,5 +63,5 @@ if __name__=="__main__":
     result=choose(a.brief,a.style)
     # Only explicit technical requirements should select production runtimes.
     result["production_tools"]=list(dict.fromkeys(["shots","opus",*a.need]))
-    result["after_upload"]=["scripts/integrate.py",*result["production_tools"],"--install","--verify"]
+    result["after_upload"]=["scripts/fallback.py",*result["production_tools"]]
     print(json.dumps(result,ensure_ascii=False,indent=2))
