@@ -6,8 +6,9 @@ import numpy as np
 
 SHA = 'ab5ef1d48f0bb9fdf5d7bbc1c6c07df75a770451eb3fc771d0cff4227ff02201'
 p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('--zelva', action='store_true', help='use the secondary benchmark')
 p.add_argument('--reference', type=Path)
-p.add_argument('--start', type=int, default=1677, help='zero-based reference frame')
+p.add_argument('--start', type=int, default=None, help='zero-based reference frame')
 p.add_argument('--first', type=int, default=1, help='first production frame label')
 p.add_argument('--baseline', type=Path)
 p.add_argument('--candidate', type=Path)
@@ -15,6 +16,12 @@ p.add_argument('--out', type=Path)
 args = p.parse_args()
 default = Path.home() / 'Documents/Codex/SamikXCodexmotion-References/Zelva-reference.mp4'
 ref = args.reference or Path(os.environ.get('SAMIK_ZELVA_REFERENCE') or default)
+if not args.zelva:
+    from cinematic import library, manifest
+    name, SHA = next((k,v) for k,v in manifest()['files'].items() if k.endswith('.mp4'))
+    ref = args.reference or library()/name
+if args.start is None:
+    args.start = 1677 if args.zelva else args.first-1
 if not ref.is_file() or hashlib.sha256(ref.read_bytes()).hexdigest() != SHA:
     p.error('Original benchmark missing or changed. Use the verified local copy or report an unverified review.')
 def video(path):
@@ -24,7 +31,7 @@ def video(path):
     return cap
 r = video(ref)
 n = int(r.get(cv.CAP_PROP_FRAME_COUNT))
-print('Verified Zelva reference', n, 'frames at 24 fps')
+print('Verified Zelva reference' if args.zelva else 'Verified Cinematic Edition', n, 'frames at 24 fps')
 if not any([args.baseline,args.candidate,args.out]):
     raise SystemExit(0)
 if not (args.baseline and args.candidate and args.out) or args.start < 0:

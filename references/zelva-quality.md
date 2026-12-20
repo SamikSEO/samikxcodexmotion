@@ -1,12 +1,12 @@
-# Zelva quality benchmark
+# Zelva | Secondary diagnostic
 
-Use the user-supplied short *How A Whole Town Got Away With Murder* as the default standard for character acting, camera, rhythm, lighting, depth and finish. Learn from the performance. Create original characters and staging, preserving any approved identities. Never insert reference footage, dialogue, music or branding into a film. An explicit new brief takes precedence.
+Use the user-supplied short *How A Whole Town Got Away With Murder* as a secondary check alongside the [Cinematic Edition](cinematic/style.md) for character acting, camera, rhythm, lighting, depth and finish. Learn from the performance. Create original characters and staging, preserving any approved identities. Never insert reference footage, dialogue, music or branding into a film. An explicit new brief takes precedence.
 
 ## Locate the source
 
 The local review copy is 720 × 1280 at 24 fps, 2,445 frames. Keep the video and extracted frames outside the distributed skill. On another machine, set SAMIK_ZELVA_REFERENCE to the original file or put it under ~/Documents/Codex/SamikXCodexmotion-References/Zelva-reference.mp4. Run the following from the skill folder with Python, OpenCV and NumPy.
 
-    python scripts/reference_review.py
+    python scripts/reference_review.py --zelva
 
 If unavailable, consult [the reference study](reference-study.md), identify the missing evidence and label the result provisional. Never silently substitute a prior production or declare a match. For a different user-selected reference use its own timing and record its identity separately.
 
@@ -30,7 +30,7 @@ If unavailable, consult [the reference study](reference-study.md), identify the 
 
 For a 24 fps shot, supply equal-length trimmed baseline and candidate clips. The following example compares production frames 250–305 with a 56-frame reference passage. Select a fresh output folder. For other rates keep original timing and use timestamp-aligned review copies.
 
-    python scripts/reference_review.py --baseline A.mp4 --candidate D.mp4 --start 1677 --first 250 --out review-D
+    python scripts/reference_review.py --zelva --baseline A.mp4 --candidate D.mp4 --start 1677 --first 250 --out review-D
 
 Inspect every group for a hero shot, every changed passage and all critical contacts. Compare action phases separately when timing differs. Review full-size crops, normal speed with sound, quarter speed, phone scale and adjacent cuts. Check posture, hand silhouettes, facial intent, camera acceleration, temporal flicker, light, caption collisions, audio sync and endpoint poses. For a new production use the first animated blocking pass as baseline.
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "SamikXCodexmotion"
   short_description: "Direct Blender character films with expressive inked acting"
-  default_prompt: "Use $samikxcodexmotion to use the attached Zelva reference as the default quality benchmark and direct an original Blender short with expressive hand acting, motivated camera moves and a visible payoff."
+  default_prompt: "Use $samikxcodexmotion with the verified Cinematic Edition style and Blender workflow. Preserve the approved look, physical acting and camera direction."

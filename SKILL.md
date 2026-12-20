@@ -1,15 +1,15 @@
 ---
 name: samikxcodexmotion
-description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcode animation requests, Zelva as the default quality benchmark, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
+description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcode animation requests, the Cinematic Edition house style, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
 ---
 
 # SamikXCodexmotion
 
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
-## Default quality benchmark
+## Default style and reuse
 
-Read [Zelva quality and review](references/zelva-quality.md) first for narrative film work. The attached Zelva short is the default quality benchmark, including when the user says “my preferred style” or invokes this skill alone. Study its acting, camera timing, lighting and finish before choosing assets. Preserve the specific brief and approved character identities. Use [The Price of a Flame](references/flame/direction.md) only for story structure, returning cast and continuity. Never inherit its rig limitations, pacing or framing as a quality target.
+Read [Cinematic Edition](references/cinematic/style.md) first. Invoking $samikxcodexmotion alone or requesting “my preferred style” selects the final *The Price of a Flame – Cinematic Edition* master. Use its verified Blender project, camera tracks, character performance, lighting, sound and finishing pipeline as the default. For the identical film use the exact-copy command. For new stories work from a fresh project copy. Preserve approved identities and respect the current brief. Use Zelva as a secondary diagnostic only.
 
 Coordinate Rea Video for reference analysis, Lemo-Opuscar for direction when enabled, Blender for performance, Earshot for sound and the inspection skills for acceptance. Keep moving inked characters, believable environments, tactile contact and a visible payoff. Compare each critical action against the reference and the previous take. Fix regressions and retest before approval. For covers check silhouette, expression and focal hierarchy at thumbnail size.
 

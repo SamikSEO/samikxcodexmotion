@@ -1,6 +1,6 @@
 # The Price of a Flame | Story and continuity archive
 
-Use this film for narrative structure and continuity only. Apply the [Zelva benchmark](../zelva-quality.md) for quality decisions. Keep the identity of a returning cast. For a new story, invent characters, setting, decisive action and palette accents that serve that story. The current brief takes priority.
+Use this film for narrative structure and continuity only. Use the [Cinematic Edition](../cinematic/style.md) for final style and quality decisions. Keep the identity of a returning cast. For a new story, invent characters, setting, decisive action and palette accents that serve that story. The current brief takes priority.
 
 ## Find the right example
 
