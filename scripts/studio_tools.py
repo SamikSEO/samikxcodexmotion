@@ -2,19 +2,28 @@
 from pathlib import Path
 import sys,json,re,argparse,os
 if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
-HOME=Path(os.environ.get('ZELVA_TOOLS',Path.home()/'AppData/Local/CodexVideoTools/zelva-integrations'))
-def items():
+from integrate import HOME, ROOT
+def items(only='list'):
  for mode,file in [('astra','cases'),('resource','resources')]:
-  for row in (HOME/'awesome-gpt-6.3-astra/data'/(file+'.jsonl')).read_text(encoding='utf-8-sig').splitlines():
+  data=HOME/'awesome-gpt-6.3-astra/data'/(file+'.jsonl')
+  if only not in ('list',mode) or not data.is_file():continue
+  for row in data.read_text(encoding='utf-8-sig').splitlines():
    r=json.loads(row)
    title=' '.join([r['title']['en'],r['category'],*r.get('stack',[]),*r.get('shares',[]),r['id']])
    yield mode,title,r.get('post') or r.get('url')
 
  for src,d,pattern in [('shot','video-shotcraft/references/shots','*/*.md'),('style','lemo-opuscar/styles','*/STYLE.md'),('pipeline','OpenMontage/pipeline_defs','*.yaml'),('shader','lygia','**/*.glsl')]:
+  if only not in ('list',src):continue
+  if src=='style' and not (HOME/d).is_dir():
+   for card in json.loads((ROOT/'assets/lemo/catalogue.json').read_bytes()):
+    yield src,card['slug']+' '+card['en'],card['line']
+   continue
   for f in sorted((HOME/d).glob(pattern)):
    if '_template' in f.parts or f.name=='ATTRIBUTION.md':continue
    yield src,f.relative_to(HOME/d).as_posix(),str(f)
- for rec in json.loads((HOME/'awesome-opus5-5-videos/data/videos.json').read_bytes()):
+ index=HOME/'awesome-opus5-5-videos/data/videos.json'
+ if only not in ('list','reference') or not index.exists():return
+ for rec in json.loads(index.read_bytes()):
   yield 'reference',' '.join([rec['slug'],rec['category'],*rec.get('tech_tags',[])]),rec['post_url']
 def resolve(path,stack=()):
  root=(HOME/'lygia').resolve()
@@ -36,7 +45,7 @@ if __name__=='__main__':
   print(dict(Counter(x[0] for x in items())))
  else:
   n=0
-  for kind,title,link in items():
+  for kind,title,link in items(a.action):
    if kind==a.action and all(t.lower() in title.lower() for t in a.terms):
     print(title,'|',link);n+=1
     if n>=a.limit:break

@@ -1,4 +1,4 @@
 interface:
   display_name: "SamikXCodexmotion"
   short_description: "Direct Blender character films with expressive inked acting"
-  default_prompt: "Use $samikxcodexmotion. Start with tailored Google Flow prompts. With references supplied, check companion skills and proceed with the Cinematic Edition production and quality tests."
+  default_prompt: "Use $samikxcodexmotion. Select scenic references and ambience from Lemo first, then write tailored Google Flow prompts. With references supplied, check companion skills and proceed with the Cinematic Edition production and quality tests."
