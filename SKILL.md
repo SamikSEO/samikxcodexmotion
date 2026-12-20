@@ -1,15 +1,19 @@
 ---
 name: samikxcodexmotion
-description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcodex, Samikcode animation requests, the Cinematic Edition house style, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
+description: "Start Samikcodex film projects with tailored Google Flow reference prompts, then set up companion skills after upload. Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcodex, Samikcode animation requests, the Cinematic Edition house style, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
 ---
 
 # SamikXCodexmotion
 
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
+## Flow handoff
+
+Start every new invocation with the [Flow guide and upload workflow](references/flow-first.md). Give the user tailored copy-ready prompts for the cast, set, ambience, contact props and a finished keyframe before asking for uploads. With sheets already present, acknowledge coverage and continue in the same turn. For production after upload, check and install missing bundled skills with scripts/production_setup.py, then use them directly. The guide changes intake only. Preserve all quality tests below.
+
 ## Default style and reuse
 
-Read [Cinematic Edition](references/cinematic/style.md) first. Invoking $samikxcodexmotion alone or requesting “my preferred style” selects the final *The Price of a Flame – Cinematic Edition* master. Use its verified Blender project, camera tracks, character performance, lighting, sound and finishing pipeline as the default. For the identical film use the exact-copy command. For new stories work from a fresh project copy. Preserve approved identities and respect the current brief. Use Zelva as a secondary diagnostic only.
+Read [Cinematic Edition](references/cinematic/style.md) before production. Invoking $samikxcodexmotion alone or requesting “my preferred style” selects the final *The Price of a Flame – Cinematic Edition* master. Use its verified Blender project, camera tracks, character performance, lighting, sound and finishing pipeline as the default. For the identical film use the exact-copy command. For new stories work from a fresh project copy. Preserve approved identities and respect the current brief. Use Zelva as a secondary diagnostic only.
 
 Coordinate Rea Video for reference analysis, Lemo-Opuscar for direction when enabled, Blender for performance, Earshot for sound and the inspection skills for acceptance. Keep moving inked characters, believable environments, tactile contact and a visible payoff. Compare each critical action against the reference and the previous take. Fix regressions and retest before approval. For covers check silhouette, expression and focal hierarchy at thumbnail size.
 

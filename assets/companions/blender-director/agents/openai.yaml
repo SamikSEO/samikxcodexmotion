@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Director"
+  short_description: "Build editable Blender scenes and rigged Three.js assets"
+  default_prompt: "Use $blender-director to build an editable Blender asset for my project."

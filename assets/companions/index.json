@@ -1,0 +1,72 @@
+{
+  "animation-inspector": {
+    "instructions.md": "d956f80524786f5565d9602e435beec46da591e7e9a849945c9de93adbceb574",
+    "scripts/inspect_cut.py": "c8eaeb22e5c72e41fb435da571208e89d90aaa5e853204e149cf9aa0e5c912d3",
+    "scripts/media_check.py": "a85daae360817c67fa40d62bc3a94dba5c0307ccea330fb006fadc6918607615"
+  },
+  "asset-forge": {
+    "instructions.md": "11dd5036116e6e9d7b491d253f3fc58b53579585b1c13314fcfb69b32510ef22",
+    "scripts/forge.py": "dadd8f37143fa20b91915228e08cfb7b04f2a385d2a58762fca7d2a81eb69732"
+  },
+  "blender-director": {
+    "agents/openai.yaml": "a7861e9216abc9afbd45852dc363be209f424e27de78a7f101e795d3c37eb214",
+    "instructions.md": "d3c9c432ab4e170ef1e9e785a35c6d7d916553ccaaeba52036bb24d6391dfb6a"
+  },
+  "continuity-director": {
+    "instructions.md": "7d9c54c94e257ecd268df0285c46cc74a7770077c7e83afd8ccc4f37d18425e5",
+    "scripts/continuity.py": "6300d6bf3b66780454f6a3fc0fc8c080b7ddb2ae749b327bfc6fe14e2d6b42a2"
+  },
+  "earshot": {
+    "LICENSE.txt": "d9177365c7471d18ecd623ce7b8849e26ab8d7e7fea13e1fcbda62397ecb9db8",
+    "instructions.md": "5c1164a097dae5a3770e4bf6392f586df05cbde396f9afa27cc48d2ee47f367c"
+  },
+  "facial-director": {
+    "instructions.md": "36c054f97c2c104f5471f0cd1d5eed29ae57bbb1ef875f7355d219c112ee2b0a",
+    "scripts/capture.py": "c4e874223d72fe098aff64171bd179506a3745d8f1f3468f63bec90459039121",
+    "scripts/speech.py": "64ee56f80d441a36a756ed8210edd632f1cb408fc92b672edc34b6467e1f6c2a"
+  },
+  "motion-director": {
+    "instructions.md": "735e63159449548eb9c44ba9485f10fe0fccc02bbd5000d21afcedce4324da26",
+    "scripts/capture.py": "fece06ea9bb6c1466fcb80b281db559169e3c3d9f3c97abc94cdc8303eded164",
+    "scripts/retarget.mjs": "ea73522a6e7b3b9eb37bc86f7ff0c38fcf4aa2ce4fd08bf5f73b9ff3e2dbf758"
+  },
+  "real-sound": {
+    "LICENSE.txt": "d9177365c7471d18ecd623ce7b8849e26ab8d7e7fea13e1fcbda62397ecb9db8",
+    "instructions.md": "c61270548c48e5d062e5973c62cd2449bea6d96b1930305583a3019252a7bbc1",
+    "references/design-format.md": "d02b5163f1add9df79101b15493979b4afb0abd40221a63f78fb606cddbf7c24",
+    "references/licences.md": "b3148cc87015d54ce30e0e0ac7117e1092cb3b64f034eca31e5ce8101a348374",
+    "references/process.md": "10bac9eed994ead133699e22f5010f1fcb7a426c3037959abded7b77ee69d49b",
+    "references/sound-design.md": "199c18ada0ff8a5782479bd41eb90fd2011eafa188a251a837f95b94bb5f5389",
+    "references/troubleshooting.md": "15459cbac0dfb0b060ba0521f81e21ebc4aea9d3df09606e3ce1f4708daa2963",
+    "scripts/analyze.py": "b3d450d895d74214656c290e9240848ac49ed03175451598f8e59a7872ced208",
+    "scripts/arrange.py": "e90d919d0a9d3835e9a822ef5324d41afce74e39af7c2507b8e73fcb079c8552",
+    "scripts/audit.py": "6c65d730dd98e25a3bea447ac21cd3ce0b5c0d29637a26ecfcfb9f0c43afd01b",
+    "scripts/credits.py": "35f84bf5890adafb58bc0628f4208f80347468fd82fa805d66a25968ee28f545",
+    "scripts/licences.py": "f45281439ef379828391cb68332c6555101a6297facd1180c38fbccc20af92b4",
+    "scripts/master.py": "77a1f133ecc372c5166399ec3849826130c5be82faffd2236708522caaa28798",
+    "scripts/mix.py": "4c3d5b94e6141a8bd8942ff6e95c28cd791361b0aeb3c08eea46c24c274256d5",
+    "scripts/mux.mjs": "b387c76f5f940451a3af10c3535d00bd085fad017652e64b1344b719092c15bc",
+    "scripts/qa.py": "0244b29ac1d3b7c891698889e20aa21ebef107b7a30a084c76f9ae77a90d2aa1",
+    "scripts/variant.py": "39c5c35548c853c8b45da4436b4b6a11a1cdfe4b4dbedf490b9846f5c511772b",
+    "templates/SOUND_BRIEF.md": "4f4f7fb073a93764b5f2dd1c26b3ef5f86992d60c9b532cd3b2c58db8279e808",
+    "templates/arc.json": "25f36746c18468f38fe9dade8b4cfbdd9eacef6dd43b3bce8e61fa97d32ee902",
+    "templates/audit_entry.json": "cc4dc8fa1fff459d60223a71f82f6c249c1cca97f6542ea2b906ff8c1b0ae4fe",
+    "templates/cues.json": "8b4b60bef715948a3400a765937c5209ee98c3258fa35132f7b97b3d8a6ee303",
+    "templates/design_fragment.json": "1388f4ebe4c08930f8b6db454497a5f7c873797e0821b697200a3d9288b601de",
+    "templates/manifest_entry.json": "124447d4f563f8541518dc2bd10561e9d4b87a4137b74991197d191883edd93b",
+    "templates/prompts/critic_director.md": "52840ae7b9cbbe8d6587a6a4f8a985ccf7537270abc1cdd4727983dc9597b6dd",
+    "templates/prompts/critic_edges.md": "b23957fcb7b1e375fe319cb7ab49a26b5bf9d6f00f68eb4ebbc6bb054586c342",
+    "templates/prompts/critic_masking.md": "96cedc89296263fa6cb3318328217ef29f0220655ff5975f19afe1d10809ac59",
+    "templates/prompts/critic_sync.md": "607072d2858080a102a4d28c8b95160c8aa2c6f34590c03de52ea7ac4b648f17",
+    "templates/prompts/critic_tonal.md": "32f52f61b31e67b4f16bb8bff37a64c55fd30b873f8ccb6839224c03edd002df",
+    "templates/prompts/designer.md": "e077b95dc39d4e2feae6007cdc877529b3f66c018cc06717ccbe25e7435fd1c8",
+    "templates/prompts/fixer.md": "619141714e4648cb3c90032ede95fa2438931e753a657a9c11481e70627a1a65",
+    "templates/prompts/licence_audit.md": "a7c8aee51fe30bd06c4aef53ab83f6587310359db5418a7c374a3cbe1a3d8f96",
+    "templates/prompts/music_supervisor.md": "a9fed9c3075ae1769717932e456b0b379940c264a951d6ccc563a6a41d1471ca",
+    "templates/prompts/sourcing.md": "a05c61567e707187b6eb81a667931a4344b9374734ce3f8988e8d4f0ba76eac9",
+    "templates/sounddesign.json": "cda74dd778db5ca0ebf6f51d62efef8545c1f39688a10b264a73d73391c26da5"
+  },
+  "samikcodex": {
+    "instructions.md": "cd65c57de4b56b713c4d42aa2b93e17141de8bd9f77a33ed48d33c823642a560"
+  }
+}
