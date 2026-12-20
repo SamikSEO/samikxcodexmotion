@@ -1,6 +1,6 @@
 ---
 name: samikxcodexmotion
-description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcode animation requests, the Cinematic Edition house style, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
+description: "Use the SamikXCodexmotion Studio library to find, build and reuse 3D characters, props and environments. Direct original vertical narrative shorts for Blender, Astra or Three.js with expressive inked characters, anatomically grounded gestures, realistic environments, precise camera blocking, tactile action, narration, and sound. Use for Samikcodex, Samikcode animation requests, the Cinematic Edition house style, reference-first storytelling, reference breakdowns, shot plans, reusable production prompts, film thumbnails and Three.js films."
 ---
 
 # SamikXCodexmotion
@@ -21,6 +21,10 @@ Read [Ink performance and story direction](references/ink-performance.md) before
 - For new premium character films, default to Blender with skinned actors, an animated acting test and evaluated contact checks. Use an illustrated or hybrid workflow when the brief calls for it or an existing film requires matching continuity. Name the actual medium. Keep anatomy and performance when blending styles. Avoid defaulting to hinged figures, rigid profiles, mitten grips or whole-body sliding.
 - For a moral story, let a final visible choice resolve the opening conflict. Show who benefits and allow a reaction before fading out. Check that a silent viewer can explain the change.
 - For renders, test an animated reach, a weight transfer and a reaction before the full encode. Inspect the moving sequence as well as individual poses. Use [gesture_strip.py](scripts/gesture_strip.py) for adjacent frames when useful. For prompt-only work, specify the same checks in the handoff.
+
+## Local character and motion library
+
+For each new character or animation production, follow [Samik Creator](references/samik-creator.md) before building or animating. Check the reusable cast and motion catalogue automatically. Reuse approved Blender masters, use supplied Flow sheets to lock new identities, and verify a short acting test. Keep LAFAN1 isolated for research. No extra skill invocation is needed.
 
 ## Automatic production skills
 
