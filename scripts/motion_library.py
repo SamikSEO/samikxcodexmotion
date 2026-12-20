@@ -35,6 +35,7 @@ def run(cmd="status",*args):
         for clip in args:
             path,label=clips[clip]
             out=LIB/"Motions"/("CMU-"+clip+".blend")
+            out.parent.mkdir(parents=True,exist_ok=True)
             if out.exists(): raise FileExistsError(out)
             bpy.context.scene.render.fps=24
             bpy.context.scene.render.fps_base=1
@@ -62,6 +63,7 @@ def run(cmd="status",*args):
     name=args[0]
     path=key(name)
     if cmd=="publish":
+        CAST.mkdir(parents=True,exist_ok=True)
         if path.exists(): raise FileExistsError(path)
         col=bpy.data.collections[name]
         if not any(o.type=="ARMATURE" for o in col.all_objects): raise ValueError("Missing rig")

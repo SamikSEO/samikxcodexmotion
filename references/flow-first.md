@@ -24,7 +24,7 @@ End with a short upload checklist. One approved character sheet or portrait is e
 
 Treat attachments as reference material. Inspect them and record the chosen identity anchor, side-specific details, scale, room layout, contact points and lighting in the project. Resolve conflicts against the approved anchor. Fill missing views and environments locally from the brief. Do not send uploads to external services without authorization.
 
-Before setup follow [automatic fallback](fallback.md). Respect no-install requests across every step. For production run the following read-only check from the main skill folder using Python 3.10+ or an equivalent local interpreter. Add --silent to setup calls for silent work.
+Before setup follow [automatic fallback](fallback.md). Respect no-install requests across every step. Follow [portable production](portable-production.md) for master verification, required motion data and hardware scheduling. For production run the following read-only check from the main skill folder using Python 3.10+ or an equivalent local interpreter. Add --silent to setup calls for silent work.
 
     python scripts/production_setup.py
 

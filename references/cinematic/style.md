@@ -4,7 +4,7 @@ Use the final **The Price of a Flame – Cinematic Edition** master for style, p
 
 ## Select the right kind of reuse
 
-Run these from the installed skill directory. Use a fresh output directory in the project. The verified MP4, SRT and Blender ZIP live under ~/Documents/Codex/SamikXCodexmotion-References/Cinematic-Edition on the production PC. On another machine set SAMIK_CINEMATIC_DIR to a folder containing those same three files. [Manifest](manifest.json) pins their names and hashes.
+Run these from the installed skill directory. Use a fresh output directory in the project. The verified MP4, SRT and Blender ZIP live under ~/Documents/Codex/SamikXCodexmotion-References/Cinematic-Edition on the production PC. On another machine use the [bundled portable project](../portable-production.md) automatically. Set SAMIK_CINEMATIC_DIR only for an external original package, required for exact MP4 copies. [Manifest](manifest.json) pins their names and hashes.
 
 - For the same video unchanged, run `python scripts/cinematic.py --exact NEW_FOLDER`. Deliver the verified bit-for-bit MP4 and matching subtitles. No re-encoding.
 - For an edit, sequel or new film in this style, run `python scripts/cinematic.py --project NEW_FOLDER`. Start from Flame.blend and its adjacent audio and render scripts. Preserve the master and work in the copy. Use the actual camera track in images.json, not the old example coordinates. Follow READ ME.txt. The flat editing viewport and a standard Blender F12 render omit the custom ink and finishing passes.
@@ -13,7 +13,7 @@ Run these from the installed skill directory. Use a fresh output directory in th
 
 ## Direct from the approved master
 
-Verify with `python scripts/cinematic.py` and inspect relevant frames and audio before blocking. The 34 shots use inclusive Blender frames 1–1560 at 24 fps, portrait 1080 × 1920, 65 seconds with the last five reserved for the moral. Treat these as defaults for this format. Use the duration the user requests.
+Verify with `python scripts/cinematic.py` and inspect relevant frames and audio before blocking. Use the included lossless stills and the animated Blender timeline when the original film is unavailable. Use frame-matched video review only with an actual baseline clip. The 34 shots use inclusive Blender frames 1–1560 at 24 fps, portrait 1080 × 1920, 65 seconds with the last five reserved for the moral. Treat these as defaults for this format. Use the duration the user requests.
 
 | Frames | Performance and camera |
 |---|---|

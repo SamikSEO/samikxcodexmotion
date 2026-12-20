@@ -15,6 +15,10 @@ Follow [automatic fallback](references/fallback.md) before any production setup,
 
 Before writing any Flow prompt, silently follow [scene selection and automatic setup](references/automatic-direction.md). Use the bundled Lemo catalogue when permitted, otherwise original direction, to choose and inspect scene references, lock ambience, then start the [Flow guide and upload workflow](references/flow-first.md). Give the user tailored copy-ready prompts for the cast, set, ambience, contact props and a finished keyframe before asking for uploads. With sheets already present, acknowledge coverage and continue in the same turn. For production after upload, check bundled skills with scripts/production_setup.py. Apply the fallback decision before installing any missing skills or using scripts/integrate.py. Use the selected tools directly. The guide changes intake only. Preserve all quality tests below.
 
+## Portable production
+
+After the guide and before new production, follow [portable production](references/portable-production.md) automatically. Verify the packaged Blender project and cast, use motion_setup.py for motion-dependent work, and schedule full-quality batches with render_schedule.py. Apply fallback and permissions before any download. Keep Flow authentication local to each account. Never substitute a lower-quality render for insufficient hardware.
+
 ## Default style and reuse
 
 Read [Cinematic Edition](references/cinematic/style.md) before production. Invoking $samikxcodexmotion alone or requesting “my preferred style” selects the final *The Price of a Flame – Cinematic Edition* master. Use its verified Blender project, camera tracks, character performance, lighting, sound and finishing pipeline as the default. For the identical film use the exact-copy command. For new stories work from a fresh project copy. Preserve approved identities and respect the current brief. Use Zelva as a secondary diagnostic only.

@@ -1,0 +1,26 @@
+{
+  "archive": "portable.zip",
+  "sha256": "e5816a12ff5e5ff983a6a84801cfc90a498ea9cdc2bc8d513111cd08ba63f162",
+  "frames": [
+    "reference-0021.png",
+    "reference-0125.png",
+    "reference-0222.png",
+    "reference-0270.png",
+    "reference-0271.png",
+    "reference-0292.png",
+    "reference-0710.png",
+    "reference-0855.png",
+    "reference-1170.png",
+    "reference-1220.png",
+    "reference-1367.png",
+    "reference-1430.png",
+    "reference-1512.png"
+  ],
+  "source": {
+    "The Price of a Flame - Cinematic Edition.mp4": "97e053208351840c69e124e47a7c14a10a2488f5caa593607f0a631d19f948a8",
+    "The Price of a Flame - Cinematic Edition.srt": "aea5f87e9ae344a0123492fdad09c85ad5204f29f7b956c31965657ae0f3afad",
+    "The Price of a Flame - Cinematic Edition.zip": "1d5ea6c45a39e9fef98cd9364ece4a0010a34428295d5068b4a46b7d31aa8148"
+  },
+  "fps": 24,
+  "count": 1560
+}

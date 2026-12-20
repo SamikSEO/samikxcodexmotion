@@ -4,6 +4,8 @@ For a new production, use the local library under ~/Documents/Codex/SamikMotion 
 
 ## Preflight and discovery
 
+Use [portable production](portable-production.md) first. For a missing CMU library when motion is needed, use the authorized motion_setup.py --fetch workflow before searching. The optional desktop Asset Browser entry and MPFB/Rokoko setup are independent checks. A missing entry does not prevent loading a collection from disk. On fresh machines use the bundled Flame.blend cast for recurring identities.
+
 Run these in PowerShell with the installed skill path. Use the installed Blender and Python paths if different.
 
 ```powershell
