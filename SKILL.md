@@ -36,6 +36,8 @@ Read [Ink performance and story direction](references/ink-performance.md) before
 
 ## Local character and motion library
 
+For new cast, acting and comparison work, follow the [performance library](references/acting-library.md). Search the 20 cast variants and 200 prepared motion recipes. Use the expression controls and matched-frame comparison alongside the existing tests. Keep all approvals pending until shot-specific review passes.
+
 For each new character or animation production, follow [Samik Creator](references/samik-creator.md) before building or animating. Check the reusable cast and motion catalogue automatically. Reuse approved Blender masters, use supplied Flow sheets to lock new identities, and verify a short acting test. Keep LAFAN1 isolated for research. No extra skill invocation is needed.
 
 ## Automatic production skills

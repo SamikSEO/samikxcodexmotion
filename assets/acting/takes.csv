@@ -1,0 +1,201 @@
+id,group,pair,description
+13_01,work,,"sit on high stool, stand up"
+13_02,work,,"sit on high stool, stand up"
+13_03,work,,"sit on high stool, stand up"
+13_04,work,,"sit on stepstool, chin in hand"
+13_05,work,,"sit on stepstool, hands against chin, fidget, stand up"
+13_06,reaction,,"sit on stepstool, hands against chin, elbow out, stand up"
+13_07,work,,"unscrew bottlecap, drink soda"
+13_08,work,,"unscrew bottlecap, drink soda, screw on bottlecap"
+13_09,work,,drink soda
+13_10,work,,"jump up to grab, reach for, tiptoe"
+13_14,reaction,,laugh
+13_15,reaction,,laugh
+13_16,reaction,,laugh
+13_20,work,,wash windows
+13_21,work,,wash windows
+13_22,work,,wash windows
+13_23,work,,sweep floor
+13_24,work,,sweep floor
+13_25,work,,sweep floor
+13_26,work,,"direct traffic, wave"
+13_27,work,,"direct traffic, wave, point"
+13_28,work,,"direct traffic, wave, point"
+18_01,paired,19_01,"walk, shake hands (2 subjects - subject A)"
+18_02,paired,19_02,"walk, shake hands (2 subjects - subject A)"
+18_03,paired,19_03,A pulls B; B resists (2 subjects - subject A)
+18_04,paired,19_04,A pulls B; B resists (2 subjects - subject A)
+18_05,paired,19_05,A pulls B by the elbow; B resists (2 subjects - subject A)
+18_06,paired,19_06,A pulls B by the elbow; B resists (2 subjects - subject A)
+18_07,paired,19_07,"navigate busy sidewalk; A leads the way, takes B by the arm (2 subjects - subject A)"
+18_08,paired,19_08,conversation - explain with hand gestures (2 subjects - subject A)
+18_09,paired,19_09,"conversation - explain with hand gestures, walk (2 subjects - subject A)"
+18_10,paired,19_10,quarrel - angry hand gestures (2 subjects - subject A)
+18_11,paired,19_11,quarrel - angry hand gestures (2 subjects - subject A)
+18_12,paired,19_12,"friends meet, hang out; A sits, B joins A (2 subjects - subject A)"
+19_01,paired,18_01,"walk, shake hands (2 subjects - subject B)"
+19_02,paired,18_02,"walk, shake hands (2 subjects - subject B)"
+19_03,paired,18_03,A pulls B; B resists (2 subjects - subject B)
+19_04,paired,18_04,A pulls B; B resists (2 subjects - subject B)
+19_05,paired,18_05,A pulls B by the elbow; B resists (2 subjects - subject B)
+19_06,paired,18_06,A pulls B by the elbow; B resists (2 subjects - subject B)
+19_07,paired,18_07,"navigate busy sidewalk; A leads the way, takes B by the arm (2 subjects - subject B)"
+19_08,paired,18_08,conversation - explain with hand gestures (2 subjects - subject B)
+19_09,paired,18_09,"conversation - explain with hand gestures, walk (2 subjects - subject B)"
+19_10,paired,18_10,quarrel - angry hand gestures (2 subjects - subject B)
+19_11,paired,18_11,quarrel - angry hand gestures (2 subjects - subject B)
+19_12,paired,18_12,"friends meet, hang out; A sits, B joins A (2 subjects - subject B)"
+22_01,paired,23_01,B sits; A pulls up B (2 subjects - subject A)
+22_02,paired,23_02,A sits; B pulls up A (2 subjects - subject A)
+22_03,paired,23_03,"A sits, holds face in hands; B kneels, comforts A (2 subjects - subject A)"
+22_04,paired,23_04,"B comforts A, puts one hand on A's shoulder (2 subjects - subject A)"
+22_05,paired,23_05,"A comforts B, puts both hands on B's shoulders (2 subjects - subject A)"
+22_06,paired,23_06,"B comforts A, puts both hands on A's shoulders (2 subjects - subject A)"
+22_07,paired,23_07,"A comforts B, puts one hand on B's shoulder (2 subjects - subject A)"
+22_08,paired,23_08,"hold hands, swing arms, walk (2 subjects - subject A)"
+22_09,paired,23_09,"A gives B a shoulder rub; B sits, A stands (2 subjects - subject A)"
+22_10,paired,23_10,"A shelters B, a younger child, from harm (2 subjects - subject A)"
+22_11,paired,23_11,"B shelters A, a younger child, from harm (2 subjects - subject A)"
+22_12,paired,23_12,A stumbles into B (2 subjects - subject A)
+22_13,paired,23_13,A passes soda to B; both drink (2 subjects - subject A)
+22_18,paired,23_18,"A stares down B, leans with hands on high stool (2 subjects - subject A)"
+22_19,paired,23_19,"B stares down A, leans with hands on high stool (2 subjects - subject A)"
+22_21,paired,23_21,"conversation - B pounds high stool, points at A (2 subjects - subject A)"
+22_22,paired,23_22,walk; B catches keys thrown by A (2 subjects - subject A)
+22_23,paired,23_23,walk; A catches keys thrown by B (2 subjects - subject A)
+22_24,paired,23_24,walk; B catches wallet thrown by A (2 subjects - subject A)
+22_25,paired,23_25,walk; A catches wallet thrown by B (2 subjects - subject A)
+23_01,paired,22_01,B sits; A pulls up B (subjects - subject B)
+23_02,paired,22_02,A sits; B pulls up A (subjects - subject B)
+23_03,paired,22_03,"A sits, holds face in hands; B kneels, comforts A (2 subjects - subject B)"
+23_04,paired,22_04,"B comforts A, puts one hand on A's shoulder (2 subjects - subject B)"
+23_05,paired,22_05,"A comforts B, puts both hands on B's shoulders (2 subjects - subject B)"
+23_06,paired,22_06,"B comforts A, puts both hands on A's shoulders (2 subjects - subject B)"
+23_07,paired,22_07,"A comforts B, puts one hand on B's shoulder (2 subjects - subject B)"
+23_08,paired,22_08,"hold hands, swing arms, walk (2 subjects - subject B)"
+23_09,paired,22_09,"A gives B a shoulder rub; B sits, A stands (subjects - subject B)"
+23_10,paired,22_10,"A shelters B, a younger child, from harm (2 subjects - subject B)"
+23_11,paired,22_11,"B shelters A, a younger child, from harm (2 subjects - subject B)"
+23_12,paired,22_12,A stumbles into B (2 subjects - subject B)
+23_13,paired,22_13,A passes soda to B; both drink (2 subjects - subject B)
+23_18,paired,22_18,"A stares down B, leans with hands on high stool (2 subjects - subject B)"
+23_19,paired,22_19,"B stares down A, leans with hands on high stool (2 subjects - subject B)"
+23_21,paired,22_21,"conversation - B pounds high stool, points at A (2 subjects - subject B)"
+23_22,paired,22_22,walk; B catches keys thrown by A (2 subjects - subject B)
+23_23,paired,22_23,walk; A catches keys thrown by B (2 subjects - subject B)
+23_24,paired,22_24,walk; B catches wallet thrown by A (2 subjects - subject B)
+23_25,paired,22_25,walk; A catches wallet thrown by B (2 subjects - subject B)
+77_01,search,,looking around
+77_02,search,,standing
+77_03,search,,ready stance
+77_04,search,,Looking around
+77_05,search,,look around with flashlight
+77_06,search,,searching ground
+77_07,search,,poking ground
+77_08,search,,investigating thing on ground with two hands
+77_14,search,,careful creeping
+77_16,search,,"laying down, getting up, careful ready pose"
+77_19,search,,"limping, hurt right leg"
+77_25,search,,careful walk and search
+77_28,search,,careful walk
+77_31,search,,silent walk
+79_01,work,,chopping wood
+79_04,work,,digging
+79_05,work,,sewing
+79_06,work,,hand shake
+79_09,work,,slicing bread
+79_10,work,,chopping onions
+79_12,work,,eating dinner
+79_13,work,,mixing batter
+79_14,work,,making dough
+79_15,work,,eating a sandwich
+79_16,work,,buying something
+79_17,work,,playing violin
+79_18,work,,playing drums
+79_19,work,,playing piano
+79_20,work,,hanging a picture
+79_21,work,,putting on a pull over
+79_23,work,,putting on a jacket
+79_24,work,,putting on button up sweater
+79_25,work,,moving heavy box
+79_26,work,,planting a tree
+79_27,work,,planting a plant
+79_28,work,,putting on a ball cap
+79_29,work,,putting on a dress
+79_30,work,,pushing a swing
+79_31,work,,writing on a chalkboard
+79_32,work,,writing on a chalkboard
+79_34,work,,fishing
+79_36,work,,answering the phone
+79_37,work,,dialing phone
+79_38,work,,drinking water
+79_41,work,,sipping coffee
+79_42,work,,eating soup
+79_43,work,,painting
+79_44,work,,washing a window
+79_55,work,,sweeping
+79_68,reaction,,cold
+79_69,reaction,,very happy
+80_01,work,,shaking hands
+80_02,work,,chopping onions
+80_04,work,,sewing
+80_05,work,,digging a hole
+80_06,work,,paying for something
+80_07,work,,hanging picture
+80_08,work,,picking up something
+80_09,work,,planting a flower
+80_11,work,,putting on a sweater
+80_12,work,,fishing
+80_13,work,,drumming
+80_14,work,,teaching
+80_15,work,,putting on a coat
+80_16,work,,mixing batter
+80_17,work,,hand mixing dough
+80_18,work,,vacuuming
+80_19,work,,pushing broom
+80_20,work,,planting
+80_21,work,,pushing swing
+80_22,work,,putting on a hat
+80_23,work,,putting on a skirt
+80_24,work,,eating
+80_25,work,,answering a phone
+80_26,work,,dialing phone
+80_27,work,,setting glass of water
+80_31,work,,making coffee
+80_32,work,,slicing
+80_33,work,,eating soup
+80_34,work,,rake leaves
+80_35,work,,putting on headphones
+80_36,work,,violin
+80_41,reaction,,freezing
+80_42,reaction,,freezing
+80_43,reaction,,happy
+80_44,reaction,,laughing
+80_45,reaction,,crying
+80_46,reaction,,crying
+80_48,reaction,,arguing
+80_50,work,,cleaning window
+80_61,work,,sweeping
+82_05,travel,,sitting on ground relaxing
+82_06,travel,,Pushing on heavy object
+82_07,travel,,Pushing on heavy object
+82_08,travel,,stand still; casual walk forward
+82_09,travel,,confident walk forward
+82_10,travel,,sad walk forward
+82_11,travel,,normal walk forward
+82_12,travel,,happy or fast walk forward
+82_13,travel,,normal walk forward
+82_14,travel,,walk forward and slow down
+82_15,travel,,walk forward and turn sideways
+113_01,gesture,,Walk backwards
+113_02,reaction,,Bow
+113_03,gesture,,Curtsey
+113_10,reaction,,"Walk, mope around"
+113_15,gesture,,Sit in chair and get up
+113_16,reaction,,Shrug
+113_23,gesture,,Stretch and yawn
+113_26,gesture,,Walk and carry
+113_27,gesture,,Wave
+139_02,search,,Shifting Weight
+139_25,search,,Giving Directions
+139_26,search,,Looking Around

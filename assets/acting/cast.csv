@@ -1,0 +1,21 @@
+name,id,role,habit,jaw,chin,nose,cheek,brow,width
+Nella,C0005,botanist,searches before answering,-0.08,0.002,0.003,0.005,0.002,1.02
+Oren,C0421,station keeper,holds a breath before speaking,0.11,0.006,-0.001,-0.002,-0.003,1.03
+Ruth,C0969,bookbinder,looks down then draws a breath,-0.11,0.003,0.006,0.001,0.002,0.97
+Silas,C1253,lantern maker,checks a fingertip before smiling,0.07,-0.001,0.004,0.002,0.001,0.98
+Mae,C1641,watchmaker,answers with her left brow,-0.04,0.004,0.005,0.003,-0.001,1.01
+Amir,C2105,cartographer,turns only after a glance,0.12,0.005,0.004,-0.002,0.001,1.03
+Coral,C0109,archivist,presses lips before disagreement,0.06,-0.003,-0.002,0.003,-0.002,0.97
+Bram,C0585,boatwright,settles on his heels,-0.12,-0.002,0.007,0.003,0.002,0.96
+Ada,C0849,midwife,softens her eyes first,0.1,-0.003,-0.002,0.004,-0.002,1.03
+Kito,C1453,messenger,scans both exits,-0.1,0.005,0.002,-0.002,-0.002,1.03
+Bea,C1781,candle seller,tilts toward the customer,0.12,-0.003,-0.001,0.004,0.002,0.96
+Hari,C2069,carver,rubs a thumb against the grain,-0.08,0.001,0.006,0.005,-0.003,1.01
+Alba,C0193,choirmaster,raises her chin before an entrance,0.12,0.005,0.004,-0.002,0.001,1.04
+Tomas,C0741,teacher,measures pauses with a blink,0.03,0.001,0.003,0.005,-0.002,0.99
+Edith,C1045,station vendor,leans away from a lie,-0.03,0.005,0.003,-0.003,0.001,1.01
+Idris,C1317,interpreter,checks the other speaker first,0.11,0.004,-0.002,0.005,0.002,1.01
+Lin,C1857,courier,leads a turn with her eyes,-0.12,0.006,0.002,-0.001,-0.002,1.04
+Dev,C2197,baker,shifts his jaw when thinking,0.05,-0.003,0.001,0.002,0.003,0.96
+Iris,C0341,tailor,holds a glance across the table,-0.12,-0.002,0.005,0.002,0.003,0.96
+Anton,C0453,retired conductor,leans forward to listen,-0.06,0.006,0.001,0.002,0.003,1.04
