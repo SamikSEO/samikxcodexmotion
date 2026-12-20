@@ -8,9 +8,9 @@ Place this repository in your Codex skills directory under `samikxcodexmotion`, 
 
 Invoke the skill with `$samikxcodexmotion`. Add a story or a creative brief when you're ready to start a production.
 
-## Default quality benchmark
+## Default style and reuse
 
-Use the [Zelva benchmark and review workflow](references/zelva-quality.md) for acting, staging, timing, camera, lighting and finish. The reference video stays local. Follow the guide to verify your copy. Use [The Price of a Flame](references/flame/direction.md) for story structure and continuity only.
+The [Cinematic Edition](references/cinematic/style.md) is the default. Use `python scripts/cinematic.py --exact NEW_FOLDER` to copy the verified master or `python scripts/cinematic.py --project NEW_FOLDER` to extract an editable Blender project. The three source files are local to the production PC. See the guide for setup on another machine. Zelva is a secondary quality check.
 
 - [65-second continuity example](references/flame/motion.mp4)
 - [Shot overview](references/flame/overview.jpg) and [34-shot camera and timing table](references/flame/shots.csv)
