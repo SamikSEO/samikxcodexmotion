@@ -46,6 +46,8 @@ Choose a visual approach before prompting. For a domestic dilemma, try dawn side
         data[NAME+'/'+key]=(value+'\n').encode('utf8') if isinstance(value,str) else value
     archive=OUT/'samikxcodexmotion-lite.zip'
     doc=OUT/'SamikXCodexmotion-Universal.md'
+    start=ROOT/'AI-START-HERE.md'
+    instructions=read('editions/setup-guide.md')+'\n\n'+standalone[standalone.index('## Scene selection'):]
     if '--check' not in sys.argv:
         with zipfile.ZipFile(archive,'w') as z:
             for k,v in data.items():
@@ -53,11 +55,13 @@ Choose a visual approach before prompting. For a domestic dilemma, try dawn side
                 item.external_attr=0o100644<<16
                 z.writestr(item,v,compress_type=zipfile.ZIP_DEFLATED)
         doc.write_bytes(standalone.encode('utf8'))
+        start.write_bytes(instructions.encode('utf8'))
     with zipfile.ZipFile(archive) as z:
         if z.testzip() or z.namelist()!=list(data) or any(z.read(k)!=v for k,v in data.items()):
             raise ValueError('Stale or damaged Lite package')
     if doc.read_text(encoding='utf8')!=standalone:raise ValueError('Stale Universal guide')
-    for path in [archive,doc]:
+    if start.read_text(encoding='utf8')!=instructions:raise ValueError('Stale assistant setup guide')
+    for path in [archive,doc,start]:
         print(path.name,path.stat().st_size,hashlib.sha256(path.read_bytes()).hexdigest())
 
 if __name__=='__main__':

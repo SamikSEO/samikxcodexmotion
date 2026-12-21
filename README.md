@@ -1,5 +1,13 @@
 # SamikXCodexmotion
 
+## Start here with any AI assistant
+
+Give your assistant [this single instruction guide](https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/AI-START-HERE.md) and send the message below. If the assistant cannot follow links, attach the file or paste its contents. You can also [read the guide on GitHub](AI-START-HERE.md).
+
+> Set up SamikXCodexmotion using https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/AI-START-HERE.md or the attached guide. Choose the edition that works here, install and verify only the tools you can use with my permission, and continue with my brief. If you cannot install software, use the built-in creative workflow in this chat. No demo.
+
+Add your story or task after the message. The guide includes an offline planning workflow for chat assistants. Local installation requires access to your computer.
+
 A skill for local Claude Code and Codex that directs original animated shorts in Blender and Three.js and writes production prompts for Astra.
 
 ## Choose an edition
