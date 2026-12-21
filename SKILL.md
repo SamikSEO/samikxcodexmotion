@@ -5,6 +5,10 @@ description: "Select Lemo scenic references and ambience before writing tailored
 
 # SamikXCodexmotion
 
+## Host compatibility
+
+Use the folder containing this SKILL.md as the skill root. For local Claude Code invoke /samikxcodexmotion and resolve sibling commands with a slash. For Codex invoke $samikxcodexmotion. Throughout the guides, dollar-prefixed skill names denote siblings, not shell commands. Resolve .codex/skills examples against the actual parent skills directory, including .claude/skills on Claude Code. Keep shell variables unchanged. Use absolute script and output paths. If a companion is missing, read assets/companions/NAME/instructions.md and resolve its resources there. Do not assume access to another host's plugins. Follow [host setup](references/hosts.md) for checks, permissions and updates.
+
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
 ## Performance and visual review
