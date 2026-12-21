@@ -7,6 +7,10 @@ description: "Select Lemo scenic references and ambience before writing tailored
 
 Build an original short in which a tiny physical detail changes what the audience believes. Design the characters to read like moving ink drawings in a convincing three-dimensional world. Preserve the user's subject, runtime, audience, language and requested deliverable. Write a self-contained production prompt when asked for a prompt. When asked for code, implement the shots and test the result. When asked for a finished film, distinguish tested renders from plans.
 
+## Performance and visual review
+
+For new productions use [performance tools](references/performance-tools.md) automatically at the relevant stages. Select a matching set and lighting preset after intake. Apply Portrait facial correctives, near-contact grip solving and secondary dynamics in working copies after blocking. Use pinned cloth for loose garments. Compare actual motion and lighting against available reference beats before delivery. Preserve approved masters and skip unrelated steps.
+
 ## Default character standard
 
 On every invocation apply [Portrait direction](references/portrait-direction.md) to character choices, Flow prompts, Blender work and handoffs. Use the bundled Portrait cast, Mae’s face and hair detailing, individualized acting, evaluated grips and the ink and grade passes for new character work. This supersedes the old v1 cast and the earlier film’s character defaults for new identities only. Preserve approved returning characters. Use the Cinematic Edition for scene direction and continuity. Keep the Flow-first order. No demo or reel unless requested.
