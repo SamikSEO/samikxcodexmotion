@@ -2,7 +2,23 @@
 
 A skill for local Claude Code and Codex that directs original animated shorts in Blender and Three.js and writes production prompts for Astra.
 
-## Install on either host
+## Choose an edition
+
+| Edition | For | Get started |
+|---|---|---|
+| **Lite** | Claude chat users who want story, Flow and shot direction | [Download the skill ZIP](https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/editions/samikxcodexmotion-lite.zip) |
+| **Studio** | Local Claude Code and Codex users who want editable rigs, scripts and production tools | [Download the installer](https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/install.py) and follow the commands below |
+| **Universal** | Other assistants that accept text or Markdown | [Open the standalone guide](https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/editions/SamikXCodexmotion-Universal.md) and paste it into a chat or attach it with your brief |
+
+**Lite:** Keep the downloaded ZIP intact. Enable code execution and file creation in Claude, open [Skills](https://claude.ai/customize/skills), upload the ZIP and enable it. Your workspace must allow custom skills. See [Anthropic's instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Lite includes the cast sheet, 20 character profiles, 99 Lemo scenic entries and a worked Flow example. Use the linked Lite ZIP instead of GitHub's whole-repository archive.
+
+**Universal:** This single text file includes the directing workflow, 20 written profiles and a worked example. It requires no installer. Lite and Universal prepare creative materials and production handoffs. Use Studio for local Blender work.
+
+**Try this brief** in any edition. “Use SamikXCodexmotion to plan a 60-second story about a watchmaker who returns a customer's lost coin. Start with the character and room prompts, then give me a timed shot list.”
+
+Maintainers can rebuild Lite and Universal with `python scripts/build_editions.py` and verify packaged content with `python scripts/build_editions.py --check`. Studio is the full repository and keeps the existing skill name.
+
+## Install Studio on either host
 
 Download [install.py](https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/install.py) and review it. From its folder run one command with Git and Python 3.10 or newer.
 
