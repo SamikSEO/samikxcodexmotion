@@ -1,4 +1,4 @@
 interface:
   display_name: "SamikXCodexmotion"
   short_description: "Direct Blender character films with expressive inked acting"
-  default_prompt: "Use $samikxcodexmotion. Select scenic references and ambience from Lemo first, then write tailored Google Flow prompts. With references supplied, apply the automatic fallback plan before setup and use the Portrait cast and Mae character standard with Cinematic Edition scene direction. Verify identity, contact, motion and ink finish. Produce only requested deliverables."
+  default_prompt: "Use $samikxcodexmotion Studio. Select scenic references and ambience from Lemo first, then write tailored Google Flow prompts. Apply the fallback plan before setup. Use the Portrait cast, Mae character standard and Cinematic Edition scene direction. Deliver new films only through the Studio release gate. Hold and report failures. Produce only requested deliverables."

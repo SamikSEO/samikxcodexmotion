@@ -22,6 +22,8 @@ For hair, build a coherent crown with separate tapered locks, contour lines and 
 
 ## Check contact and finish
 
+This plane regression is a baseline only. The [Studio gate](studio-gate.md) independently evaluates distance to actual prop surfaces. Use a corrected working copy when a master misses a finite edge.
+
     blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/portrait_check.py -- Mae
 
 Omit the actor to validate all twenty. This samples motion and the eight non-thumb distal groups against the study counter at y = -0.455 m on frames 20 through 28. Require under 1 mm peak plane deviation in that test. For changed shots replace the plane with evaluated prop geometry, measure contact and sliding through the hold, check thumb opposition, visible knuckles, fingertip overlap, release and wrist balance. Never transfer the old constraint blindly.

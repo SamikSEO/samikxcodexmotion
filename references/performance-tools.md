@@ -12,9 +12,9 @@ The new collection includes the set geometry and key, bounce and rim area lights
 
 ## Prepare each Portrait actor
 
-After retargeting, dialogue and blocking, apply to a fresh unprocessed copy. For multiple actors use successive output files. Use exact collection and prop object names. The following example uses the bundled Mae study, where the front panel is Joinery.035.
+After retargeting, dialogue and blocking, apply to a fresh unprocessed copy. For multiple actors use successive output files. Use exact collection and prop object names. The study grip targets the upper counter lip Joinery.036. The panel below ends before the fingertip contact zone.
 
-    blender -b --disable-autoexec INPUT.blend --python-exit-code 1 -P scripts/performance.py -- Mae-Portrait NEW_TAKE.blend --prop Joinery.035 --hold 20 28
+    blender -b --disable-autoexec INPUT.blend --python-exit-code 1 -P scripts/performance.py -- Mae-Portrait NEW_TAKE.blend --prop Joinery.036 --hold 20 28
 
 Omit --prop and --hold when there is no grip. Use --side Left or --side Right for one hand. Use --skip-face or --skip-dynamics for an already processed layer. Rebuild from the pre-bake scene whenever timing changes.
 

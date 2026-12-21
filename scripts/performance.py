@@ -105,8 +105,8 @@ def grip(group,prop,start,end,sides=('Left','Right'),digits=('Index','Middle','R
         near=[]
         for pt in p[ids[n]]:
             hit,no,_,dist=tree.find_nearest(Vector(pt))
-            near.append((Vector(pt)-hit).dot(no))
-        return min(near)
+            near.append(dist if (Vector(pt)-hit).dot(no)>=-1e-6 else -dist)
+        return min(near)*s.unit_settings.scale_length
     def surface():
         ev=prop.evaluated_get(bpy.context.evaluated_depsgraph_get())
         return BVHTree.FromPolygons(world(prop),[list(f.vertices) for f in ev.data.polygons])

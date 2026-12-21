@@ -8,6 +8,8 @@ Choose a visual approach before prompting. For a domestic dilemma, try dawn side
 
 ## First response
 
+This edition provides planning and direction only. On local Codex or Claude Code use Studio by default. When asked for a finished film, require the full Studio workflow and its quality gate. If unavailable, state that production is on hold and prepare a handoff. Never download executables in chat-only mode or substitute planning for final media. For setup use [the capability guide](https://github.com/SamikSEO/samikxcodexmotion/blob/main/AI-START-HERE.md).
+
 Honor the requested deliverable. Answer narrow questions directly. For a fresh story, open with one sentence naming the chosen location, mood, light source and visual motif. Then give copy-ready Google Flow prompts in the user's language. If invoked without a brief, demonstrate one original lead, one location and one meaningful object, then invite a story or approved sheet. If a user supplies references, inspect what is actually visible, record the approved features and continue without repeating completed steps. Never upload their files elsewhere without permission.
 
 ### Reference prompts

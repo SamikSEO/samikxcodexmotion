@@ -32,8 +32,7 @@ def check(folder, companions=False):
         if ret.returncode and (required or ret.returncode != 1):
             raise SystemExit("Failed check: " + script)
         return ret.returncode
-    run("scripts/cinematic.py", "--portable")
-    run("scripts/portraits.py")
+    run("scripts/studio_gate.py", "assets")
     run("assets/studio/shelf.py", "check")
     # Verify every companion digest even when optional sibling folders are absent.
     tools = folder / "scripts/production_setup.py"
@@ -111,7 +110,8 @@ def main():
         host = hints[0]
     dst = install(args.skills_dir or skills_root(host), args.update,
                   args.install_companions, args.check)
-    print("Skill files verified at",dst)
+    print("Default edition: Studio. Files verified at",dst)
+    print("Film delivery remains on HOLD until scripts/studio_gate.py release passes.")
     print("Invoke in a new local session:",("/" if host=="claude" else "$")+NAME)
     print("Host invocation and rendering capability require separate validation.")
 

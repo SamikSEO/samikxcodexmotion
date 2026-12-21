@@ -1,5 +1,7 @@
 # SamikXCodexmotion
 
+**Studio is the default for local Codex and Claude Code.** Start with [AI-START-HERE.md](AI-START-HERE.md). For new films follow the [mandatory Studio quality gate](references/studio-gate.md). A successful installation is not permission to deliver a film. Lite and Universal are for planning only.
+
 ## Start here with any AI assistant
 
 Give your assistant [this single instruction guide](https://raw.githubusercontent.com/SamikSEO/samikxcodexmotion/main/AI-START-HERE.md) and send the message below. If the assistant cannot follow links, attach the file or paste its contents. You can also [read the guide on GitHub](AI-START-HERE.md).

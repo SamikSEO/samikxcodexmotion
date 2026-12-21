@@ -5,6 +5,10 @@ description: "Select Lemo scenic references and ambience before writing tailored
 
 # SamikXCodexmotion
 
+## Mandatory Studio release policy
+
+Local Codex and Claude Code default to Studio. Read [the Studio gate](references/studio-gate.md) before any new film work. Never fall back to Lite, Universal, a lower resolution, a still or an animatic for a requested final production. Planning and setup do not require rendering. For a new film use the required preflight, inspect and release commands. A candidate is internal only. Deliver only the verified output of release. Missing inputs, unavailable checks, unreviewed flags or failed gates mean HOLD. Fix, retest and report any remaining blocker. This takes priority over earlier examples or suggested alternatives. Never claim visual parity on the strength of automated checks alone.
+
 ## Host compatibility
 
 Use the folder containing this SKILL.md as the skill root. For local Claude Code invoke /samikxcodexmotion and resolve sibling commands with a slash. For Codex invoke $samikxcodexmotion. Throughout the guides, dollar-prefixed skill names denote siblings, not shell commands. Resolve .codex/skills examples against the actual parent skills directory, including .claude/skills on Claude Code. Keep shell variables unchanged. Use absolute script and output paths. If a companion is missing, read assets/companions/NAME/instructions.md and resolve its resources there. Do not assume access to another host's plugins. Follow [host setup](references/hosts.md) for checks, permissions and updates.
