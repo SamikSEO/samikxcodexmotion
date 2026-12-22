@@ -1,5 +1,7 @@
 # SamikXCodexmotion
 
+**Studio character acting:** [Direct individual performances](references/acting-direction.md) with timed expressions, gaze, breath, head and shoulder response, speech cues and protected hand holds on the 20 Portrait rigs.
+
 **Studio is the default for local Codex and Claude Code.** Start with [AI-START-HERE.md](AI-START-HERE.md). For new films follow the [mandatory Studio quality gate](references/studio-gate.md). A successful installation is not permission to deliver a film. Lite and Universal are for planning only.
 
 ## Start here with any AI assistant

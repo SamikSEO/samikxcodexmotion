@@ -12,6 +12,8 @@ The new collection includes the set geometry and key, bounce and rim area lights
 
 ## Prepare each Portrait actor
 
+Complete [directed acting](acting-direction.md) before this pass. Apply these corrections to the resulting working scene, keeping the body blocking and beat sheet for future revisions.
+
 After retargeting, dialogue and blocking, apply to a fresh unprocessed copy. For multiple actors use successive output files. Use exact collection and prop object names. The study grip targets the upper counter lip Joinery.036. The panel below ends before the fingertip contact zone.
 
     blender -b --disable-autoexec INPUT.blend --python-exit-code 1 -P scripts/performance.py -- Mae-Portrait NEW_TAKE.blend --prop Joinery.036 --hold 20 28
