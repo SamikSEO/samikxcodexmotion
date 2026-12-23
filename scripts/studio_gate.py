@@ -224,7 +224,7 @@ def evaluate(job,preflight=False):
              'Inputs changed during checks')
     return dict(job=j,inputs=hashes,tools=versions,assets=assets,shots=result,
                 policy={k:digest(HERE/k) for k in ('studio_gate.py','studio_scene.py','reference_motion.py',
-                        'portrait_check.py','portrait_grade.py','portrait_ink.py','performance.py','secondary_motion.py')})
+                        'portrait_check.py','portrait_grade.py','portrait_ink.py','performance.py','secondary_motion.py','strand_contact.py','wardrobe.py')})
 
 
 def check_receipt(report,receipt):

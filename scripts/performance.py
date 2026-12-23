@@ -7,6 +7,8 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from secondary_motion import FABRICS,bake_guides
+from wardrobe import PATTERNS,create_panel
+from strand_contact import contacts
 
 def coords(block):
     p=np.empty((len(block),3),'f')
@@ -168,6 +170,8 @@ if __name__=='__main__':
     p.add_argument('--side',choices=['Left','Right','both'],default='both')
     p.add_argument('--skip-face',action='store_true')
     p.add_argument('--skip-dynamics',action='store_true')
+    p.add_argument('--garment',choices=PATTERNS)
+    p.add_argument('--fabric',choices=FABRICS,default='linen')
     p.add_argument('--wind',type=float,nargs=3,default=(0,0,0))
     p.add_argument('--panel',nargs=4,metavar=('MESH','PINS','FABRIC','COLLIDER'),action='append',default=[])
     args=p.parse_args(sys.argv[sys.argv.index('--')+1:])
@@ -180,10 +184,19 @@ if __name__=='__main__':
         if not s.frame_start<=args.hold[0]<=args.hold[1]<=s.frame_end:p.error('Invalid hold')
         print(grip(g,s.objects[args.prop],*args.hold,sides=('Left','Right') if args.side=='both' else (args.side,)))
     if not args.skip_dynamics:dynamics(g,s.frame_start,s.frame_end,args.wind)
+    if args.garment:
+        s.frame_set(s.frame_start)
+        panel,body=create_panel(g,args.garment,args.fabric)
+        mod=cloth(panel,'Pins',[body],s.frame_start,s.frame_end,args.fabric)
+        bake_panel(panel,mod)
+        panel.modifiers.new('Finish','SUBSURF').render_levels=2
+        panel.modifiers.new('Hem','SOLIDIFY').thickness=.0015
     for mesh,pins,fabric,body in args.panel:
         panel=s.objects[mesh]
         if panel.name.startswith('Face_and_hands') or 'delay' in panel or panel.name.startswith(('Scarf','Collar')) and panel.parent_bone=='Spine2':
             p.error('Use separate loose fabric panels')
         mod=cloth(panel,pins,[s.objects[body]],s.frame_start,s.frame_end,fabric)
         bake_panel(panel,mod)
+    if not args.skip_dynamics:
+        print('Filaments, projections, corrective keys',contacts(g,s.frame_start,s.frame_end))
     bpy.ops.wm.save_as_mainfile(filepath=str(args.output.resolve()),compress=True)

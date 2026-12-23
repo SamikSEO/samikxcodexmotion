@@ -1,6 +1,6 @@
 # SamikXCodexmotion
 
-**[Studio hair and fabric](references/performance-tools.md)** adds motion to grouped hair locks and collars on all 20 Portrait rigs. Separate loose panels support Blender cloth bakes with silk, linen, wool and leather presets.
+**[Studio hair and fabric](references/performance-tools.md)** checks individual Portrait filaments against each other and animated body surfaces. Studio can generate a cape, apron or front overskirt panel and bake it with silk, linen, wool or leather settings.
 
 **[Cinematic environments](references/story-sets.md)** — 12 editable locations with 4 lighting presets each. Studio builds the eight new sets locally on demand. Lite and Universal include all 12 location cards for planning.
 
