@@ -15,6 +15,8 @@ Use the existing fallback policy for providers. Verify the actual renderer, comp
 
 For compatible Studio ink jobs use [memory-aware rendering and recovery](render-recovery.md). Add "ink_queue": true and the required dependencies before preflight. Inspection and release verify the staged frames and metadata.
 
+For every speaking actor follow [recorded dialogue validation](acting-direction.md#recorded-dialogue-validation). Preflight compares the animated controls to the recording. Inspection and release also check the final mix. Recreate receipts after a skill upgrade.
+
 For an actual new film, prepare job.json in a writable private project directory. Resolve all media paths relative to that file. Use only trusted local files. The example describes the Nella study after solving against its upper counter lip. Replace its values with the real brief, actual object names, timing, approved reference clip and project dependencies. Do not include secrets. A reference is a comparison input, never the candidate itself.
 
 ```json

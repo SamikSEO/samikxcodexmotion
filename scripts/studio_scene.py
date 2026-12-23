@@ -6,6 +6,22 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from acting_score import MOUTH
+
+
+def mouth_keys(face, actor):
+    keys = face.data.shape_keys.key_blocks
+    for name in MOUTH:
+        key = keys.get(actor.get('jaw','jawOpen') if name=='jawOpen' else name)
+        require(key is not None and not key.mute, 'Missing or muted speech control '+name)
+        coords = np.empty(len(key.data)*3, np.float32)
+        base = np.empty_like(coords)
+        key.data.foreach_get('co',coords)
+        key.relative_key.data.foreach_get('co',base)
+        require(np.max(np.abs(coords-base))>1e-7, 'Empty speech shape '+name)
+
+
 def require(test, reason):
     if not test:
         raise ValueError(reason)
@@ -46,6 +62,10 @@ def audit(scene,job):
             face=s.objects[a['face']]
             require(face.type=='MESH' and not face.hide_render,'Missing visible face mesh')
             tracks={key:[] for key in a['controls']}
+            if a['speaking']:
+                mouth_keys(face,a)
+                for key in MOUTH:
+                    tracks.setdefault(a.get('jaw','jawOpen') if key=='jawOpen' else key,[])
             actors.append((rig,face,tracks,a))
         pads=[]
         for hold in shot['holds']:
@@ -66,7 +86,10 @@ def audit(scene,job):
                     'Invalid camera at '+str(frame))
             for rig,face,tracks,a in actors:
                 for key in tracks:
-                    value=face.data.shape_keys.key_blocks[key].value
+                    block=face.data.shape_keys.key_blocks[key]
+                    if a['speaking'] and (key in MOUTH or key==a.get('jaw')):
+                        require(not block.mute,'Muted mouth key at frame '+str(frame))
+                    value=block.value
                     require(math.isfinite(value),'Invalid face value')
                     tracks[key].append(value)
             meshes={}
@@ -96,7 +119,9 @@ def audit(scene,job):
             if a['speaking']:
                 require(span.get(a.get('jaw','jawOpen'),0)>.02,'Flat or missing speaking jaw on '+face.name)
             ranges.append(span)
-        evidence.append(dict(first=shot['first'],last=shot['last'],face_ranges=ranges,
+        mouths={face.name:{k:tracks[a.get('jaw','jawOpen') if k=='jawOpen' else k] for k in MOUTH}
+                for _,face,tracks,a in actors if a['speaking']}
+        evidence.append(dict(mouth_tracks=mouths,first=shot['first'],last=shot['last'],face_ranges=ranges,
                              contact_samples=checks,max_error_mm=round(worst,4)))
     return evidence
 

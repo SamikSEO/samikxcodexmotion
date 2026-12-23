@@ -114,6 +114,8 @@ def validate(j):
             need(type(h['first']) is type(h['last']) is int and start<=h['first']<=h['last']<=end,
                  'Hold outside shot')
             need(h['mesh'] and h['prop'] and isinstance(h['groups'],list) and h['groups'],'Hold lacks pads')
+    from dialogue_check import lines
+    list(lines(j))
     need(cursor==j['frames']+1,'Shot plan does not cover entire timeline')
 
 
@@ -165,6 +167,11 @@ def evaluate(job,preflight=False):
         return (job.parent/path).resolve(strict=True)
     assets=setup()
     paths,versions=tools()
+    import dialogue_check
+    speech=any(dialogue_check.lines(j))
+    if speech:
+        recognizer=dialogue_check.locate()
+        versions['rhubarb_sha256']=digest(recognizer)
     scene=local(j['scene'])
     need(scene.suffix.lower()=='.blend','Native Blender scene required')
     inputs={'scene':scene}
@@ -225,17 +232,22 @@ def evaluate(job,preflight=False):
                          f"No detectable motion in acting shot {st['first']}")
                 need(max(pair[1][2] for pair in comp['samples_reference_then_candidate'])>1,
                      'Blank or near-uniform shot')
+        if speech:
+            dialogue_check.audit(j,job.parent,result,paths['ffmpeg'],recognizer,inputs.get('candidate'))
+            need(digest(recognizer)==versions['rhubarb_sha256'],'Speech recognizer changed')
         need(hashes=={k:digest(p) for k,p in inputs.items()} and j==json.loads(job.read_text('utf-8-sig')),
              'Inputs changed during checks')
     return dict(job=j,inputs=hashes,tools=versions,assets=assets,shots=result,
                 policy={k:digest(HERE/k) for k in ('studio_gate.py','studio_scene.py','reference_motion.py',
-                        'portrait_check.py','portrait_grade.py','portrait_ink.py','performance.py','secondary_motion.py','strand_contact.py','wardrobe.py','render_schedule.py','render_queue.py')})
+                        'portrait_check.py','portrait_grade.py','portrait_ink.py','performance.py','secondary_motion.py','strand_contact.py','wardrobe.py','render_schedule.py','render_queue.py','dialogue_check.py','acting_score.py')})
 
 
 def check_receipt(report,receipt):
     prior=json.loads(json.dumps(report))
     del prior['inputs']['candidate']
     for row in prior['shots']:
+        for line in row.get('dialogue',[]):
+            del line['mix_windows_ms_score']
         for field in ('flags','peak_motion_lag_s','motion_samples'):
             del row[field]
     need(receipt['status']=='SCENE CHECKED' and receipt['fingerprint']==fingerprint(prior),

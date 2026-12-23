@@ -1,5 +1,7 @@
 # SamikXCodexmotion
 
+**[Recorded dialogue validation](references/acting-direction.md#recorded-dialogue-validation)** checks seven mouth controls against isolated speech, then checks voice timing in the candidate mix. Required for declared Studio speakers.
+
 **[Memory-aware rendering and recovery](references/render-recovery.md)** schedules serial Studio ink batches, retries failed batches and resumes verified frames from disk. Production settings and final review stay in place.
 
 **[Studio hair and fabric](references/performance-tools.md)** checks individual Portrait filaments against each other and animated body surfaces. Studio can generate a cape, apron or front overskirt panel and bake it with silk, linen, wool or leather settings.

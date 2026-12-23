@@ -43,3 +43,29 @@ Save UTF-8 acting.json beside optional voice cue files. The example below is sil
 Work from a clean, independently appended Portrait collection with quaternion animation and unconstrained head, neck and upper-body bones. The tool samples blocked rotations first, layers head, neck, shoulder and upper-spine motion, and replaces the directed facial and painted eye channels across the shot. It stores the beat settings on each rig. Always revise the original blocking and write a fresh output. Run the separate facial corrective, grip and secondary motion passes on that output. No command here renders footage.
 
 Review the eyes at fast reversals, lids during closure, speech in context, spline continuity and the hands at approach, hold and release. Vary the performance when a preset fights the intention. Require the Studio gate and artistic review before delivery. For maintenance only, scripts/check_acting.py checks all twenty rigs in Blender memory with synthetic cue timing. It is not a perceptual test.
+
+## Recorded dialogue validation
+
+For an actual Studio film, use the approved isolated voice WAV after timing edits and before music or effects. Leave room for rest at line boundaries. Keep a single continuous stem per speaker per shot when possible. If a line crosses a cut, prepare shot-specific stems and check continuity through the cut. Include each WAV in the top-level dependencies array. Set audio to true. A narrator who is never on camera does not require a face track. Declare every visible speaker even during overlapping speech.
+
+Add these fields to the relevant actor entry in the Studio job, keeping its existing rig, face and control names.
+
+~~~json
+{
+  "acting": true,
+  "speaking": true,
+  "dialogue": [
+    {"first": 6, "wav": "voice/Mae.wav", "recognizer": "pocketSphinx"}
+  ]
+}
+~~~
+
+Use one-based film frame numbers for first, including any silence in the WAV. Use the corresponding shot-local speech_first for direct_acting.py. Keep entries ordered and non-overlapping per face. Use pocketSphinx for English or phonetic for other languages. Point RHUBARB_EXE at a trusted local Rhubarb installation if it is outside PATH or the bundled Windows tool location. FFmpeg and NumPy are required. Never upload a voice or commit recordings to the skill repository.
+
+The existing studio_gate.py preflight, inspect and release commands run the checks automatically. Preflight regenerates Rhubarb cues from each pinned WAV, samples the Blender controls at every frame and rejects muted, missing or empty shapes. Portrait uses jawOpen, purse, stretch, press, lipBite, upperLip and lowerLip. Map a custom jaw through the actor jaw field. Other unsupported rigs need an equivalent validated control mapping before delivery. Keep approved facial capture intact while resolving discrepancies.
+
+The gate holds if any normalized control error exceeds 0.18, mean absolute error exceeds 0.04, a closed A cue has jaw above 0.04 or press below 0.70, or a rest cue has jaw above 0.06. These are engineering tolerances for the Portrait cue mapping. The dialogue report gives the face, frame interval, sampled frames, expected seal frames and measured errors.
+
+Inspection and release also decode the first candidate audio stream to mono at 8 kHz for analysis only. Each active one-second window is matched against the isolated line within 250 ms of its expected position. A normalized waveform score below 0.35 or a timing error above one frame puts delivery on hold. The mix_windows_ms_score entries are pairs of offset in milliseconds and match score. The delivery audio itself is untouched. Heavy processing, masking, a different take or repeated sounds may confuse matching. Diagnose the exact line, check timebase, channel routing and synchronization, then rerun from fresh preflight after edits. Never relax thresholds to clear a shot.
+
+The checks measure timing and control fidelity. Watch the final face and listen at normal speed, then inspect closures and releases frame by frame. Verify audible consonants against real lip contact, tongue and teeth clearance, gaze, brows, listener reactions and the emotional emphasis of the line. Require a reviewer to record observations under audio_lips and expressions. Hold on visible sliding, stiff acting, a wrong speaker or a recognition error even if the numbers pass.

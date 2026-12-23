@@ -159,7 +159,9 @@ def run_queue(root, job, key, worker, verify, peak=0, seconds=None, wait=0, retr
         if low is not None:
             peak = max(peak, ram-low)
         count = last-first+1
-        seconds = max(seconds or 0, (time.monotonic()-started)/count)
+        elapsed = time.monotonic()-started
+        if elapsed > 0:
+            seconds = max(seconds or 0, elapsed/count)
         del missing[:count]
     verify()
     rows = scan(root, job, key)
@@ -179,6 +181,9 @@ def execute(job, receipt, args):
          'Preflight does not cover this queue version')
     paths, versions = tools()
     paths['blender'] = str(Path(shutil.which(str(paths['blender'])) or paths['blender']).resolve(strict=True))
+    if 'rhubarb_sha256' in evidence['tools']:
+        from dialogue_check import locate
+        versions['rhubarb_sha256'] = digest(locate())
     need(versions == evidence['tools'], 'Tool versions changed')
     base = job.parent
     inputs = {'scene': (base/config['scene']).resolve(strict=True)}
