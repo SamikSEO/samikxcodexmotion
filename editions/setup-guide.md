@@ -73,7 +73,7 @@ For Claude chat use the [Lite ZIP](https://raw.githubusercontent.com/SamikSEO/sa
 
 **Studio requirements by stage**
 
-- Base setup needs Git and Python 3.10+ for the installer. The repository already supplies 20 Portrait rigs, the portable production source, four sets, Lemo metadata and the companion bundles. Do not fetch duplicate assets. The separate exact-copy master is only for unchanged reproduction.
+- Base setup needs Git and Python 3.10+ for the installer. The repository already supplies 20 Portrait rigs, the portable production source, 12 locations (four bundled models and eight built locally on demand), Lemo metadata and the companion bundles. Do not fetch duplicate assets. The separate exact-copy master is only for unchanged reproduction.
 - New film production requires Blender 5.3.1 or a newer compatible build passing the rig checks, FFmpeg, FFprobe, NumPy and OpenCV. Verify the renderer and grading environment, the portable ink build or an explicitly approved equivalent, and the actual shot reference. Install Pillow and other libraries only where a selected script requires them. Use local authorized media. Do not download an unrelated film as a reference.
 - Body capture can use existing approved takes or hand animation. Only obtain the separate CMU library for capture-dependent work with permission and sufficient disk. Do not download LAFAN1 for production. Only use speech or tracking tools when the brief requires them. Never assume paid services, automatic Google Flow access, After Effects or an API key.
 - If RAM, disk or a tool fails, preserve target quality. Change scheduling, repair setup or move to an authorized compatible host. Do not cut frame rate, resolution, animation detail or review coverage to pass.

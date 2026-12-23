@@ -36,6 +36,8 @@ for t in range(int(first),int(last)+1):
 
     for o in objs:
         if o.type!='MESH' or o.hide_render:continue
+        # The opaque CPU pass would turn transparent greenhouse glazing into walls.
+        if o.active_material and o.active_material.name.startswith('Stage glass'):continue
         ob=o.evaluated_get(g);mesh=ob.data;M=ob.matrix_world
         if o not in cache:
             mesh.calc_loop_triangles()
@@ -46,6 +48,9 @@ for t in range(int(first),int(last)+1):
             for m in mesh.materials:
                 a=[int(max(0,min(1,x))**(1/2.2)*255) for x in m.diffuse_color[:3]]
                 tag=3 if m.name.startswith('Brass') else 1 if 'Skin' in m.name else 5 if m.name.startswith(('Window','Glint','Mantle','Strand','Light','Auburn','Coffee','Ruby','Sun')) else 2 if m.name.startswith(('Oak','Walnut')) else 7
+                if m.name.startswith('Stage brass'):tag=3
+                if m.name.startswith(('Stage oak','Stage pine','Stage dark')):tag=2
+                if m.name.startswith(('Stage sky','Stage fire')):tag=5
                 pal.append(tag<<24|a[0]<<16|a[1]<<8|a[2])
             colors=np.array([pal[f.material_index] if pal else 0x777777 for f in mesh.loop_triangles],np.int32)
             cache[o]=idx,colors

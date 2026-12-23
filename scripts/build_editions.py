@@ -1,6 +1,7 @@
 """Build deterministic Claude upload and standalone assistant instructions offline."""
 from pathlib import Path
 import json, zipfile, hashlib, sys
+from set_catalog import CARDS
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'editions'
@@ -16,6 +17,8 @@ def build():
     flow=read('references/flow-first.md')
     example=flow[flow.index('### Worked example'):flow.index('## On upload')].strip()
     guide=read('editions/direction.md')
+    guide+='\n\n## Location cards\n\nThese are planning references. The editable geometry is in Studio. Choose one matching the brief, or design a custom location.\n\n'
+    guide+='\n'.join(f'- **{name}** — {layout} Detail: {detail}. Sound: {sound}.' for name,(_,layout,detail,sound) in CARDS.items())
     front="""---
 name: samikxcodexmotion-lite
 description: Use for SamikXCodexmotion Lite, cinematic animation planning, Google Flow character sheets, scene and ambience prompts, shot lists, acting direction, or visual continuity review. Produces creative briefs and production handoffs in chat.

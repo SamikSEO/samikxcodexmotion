@@ -17,6 +17,8 @@ Build an original short in which a tiny physical detail changes what the audienc
 
 ## Performance and visual review
 
+For location work read [the set library](references/story-sets.md). Use scene_direction.py to select physical geography alongside Lemo ambience before Flow prompts. Confirm the match against supplied art, carry it into staging and load only the required set. Build a custom location for unmatched briefs.
+
 For new character performances use [acting direction](references/acting-direction.md) automatically. Block intention and body contacts first. Write a beat sheet per performer and shot, lead turns with gaze, stagger the listener's reaction, protect hand holds and let real speech cues own the mouth. Run scripts/direct_acting.py on compatible Portrait working copies before sculpt, grip, secondary motion and release checks. Preserve approved capture. For prompt-only work describe the beats without running Blender.
 
 For new productions use [performance tools](references/performance-tools.md) automatically at the relevant stages. Select a matching set and lighting preset after intake. Apply Portrait facial correctives, near-contact grip solving and secondary dynamics in working copies after blocking. Use pinned cloth for loose garments. Compare actual motion and lighting against available reference beats before delivery. Preserve approved masters and skip unrelated steps.

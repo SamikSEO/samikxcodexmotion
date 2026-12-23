@@ -73,7 +73,7 @@ For Claude chat use the [Lite ZIP](https://raw.githubusercontent.com/SamikSEO/sa
 
 **Studio requirements by stage**
 
-- Base setup needs Git and Python 3.10+ for the installer. The repository already supplies 20 Portrait rigs, the portable production source, four sets, Lemo metadata and the companion bundles. Do not fetch duplicate assets. The separate exact-copy master is only for unchanged reproduction.
+- Base setup needs Git and Python 3.10+ for the installer. The repository already supplies 20 Portrait rigs, the portable production source, 12 locations (four bundled models and eight built locally on demand), Lemo metadata and the companion bundles. Do not fetch duplicate assets. The separate exact-copy master is only for unchanged reproduction.
 - New film production requires Blender 5.3.1 or a newer compatible build passing the rig checks, FFmpeg, FFprobe, NumPy and OpenCV. Verify the renderer and grading environment, the portable ink build or an explicitly approved equivalent, and the actual shot reference. Install Pillow and other libraries only where a selected script requires them. Use local authorized media. Do not download an unrelated film as a reference.
 - Body capture can use existing approved takes or hand animation. Only obtain the separate CMU library for capture-dependent work with permission and sufficient disk. Do not download LAFAN1 for production. Only use speech or tracking tools when the brief requires them. Never assume paid services, automatic Google Flow access, After Effects or an API key.
 - If RAM, disk or a tool fails, preserve target quality. Change scheduling, repair setup or move to an authorized compatible host. Do not cut frame rate, resolution, animation detail or review coverage to pass.
@@ -157,6 +157,23 @@ Choose lenses by story function. Use a wider view for geography, a normal perspe
 When actual media is available, compare equivalent beats at matched elapsed times. Check silhouettes, facial asymmetry, contact, movement speed, exposure, screen direction and the emotional payoff. Report specific timestamps or frame numbers only when observed. Separate observed issues from proposed fixes. Never claim a render, physical simulation or automated measurement without running it.
 
 For production elsewhere, supply a self-contained handoff with the approved identities, set map, prop dimensions, light directions, frame clock, shot plan, dialogue, sound cues, unresolved items and acceptance checks. This guide provides direction. It does not include executable Blender rigs, a renderer or access to the user's machine. When media production is unavailable, state exactly what was delivered.
+
+## Location cards
+
+These are planning references. The editable geometry is in Studio. Choose one matching the brief, or design a custom location.
+
+- **flat** — Domestic interior. Inspect the bundled room before locking the axis. Detail: A familiar object out of place. Sound: Fabric and distant neighbours.
+- **classroom** — School room. Confirm the desk rows and teacher sightline. Detail: A note changes hands. Sound: Chair scrape and chalk.
+- **cafe** — Cafe interior. Check the service route and seating before staging. Detail: A cup left untouched. Sound: Porcelain and overlapping voices.
+- **street** — Urban exterior. Confirm crossings and keep screen direction. Detail: A figure framed by a doorway. Sound: Footsteps on stone.
+- **watchshop** — Pine plank floor, divided rear window on the left, clock wall on the right, horizontal oak workbench behind the actor. Detail: Loose brass gear on the 0.94 m bench. Sound: Escapement ticks stop just before the reveal.
+- **bakery** — Tiled bakehouse, brick oven on the right, left bread rack and preparation table. Detail: Scored loaves and a rolling pin. Sound: Fire crackle, crust breaking.
+- **library** — Tall bookcases flanking the rear window, reading table behind the actor and shaded lamp to the right. Detail: An open book at table centre. Sound: Paper sliding over oak.
+- **station** — Clock above a platform bench, striped safety edge and tracks beyond the canopy. Detail: Face of the brass station clock. Sound: Steel wheel rhythm under the roof.
+- **greenhouse** — Iron glazing ribs, pitched roof and raised planting tables along the side aisles. Detail: Terra-cotta seedling pots. Sound: Condensation dripping onto broad leaves.
+- **harbor** — Weathered pier ends at the water, rope railing on the right and moored sailboat beyond. Detail: Coiled rope near the left bollard. Sound: Hull knocking against pilings.
+- **market** — Open stone square, striped awning and slatted fruit crates across the back. Detail: One differently coloured apple. Sound: Canvas snapping above quiet bargaining.
+- **observatory** — Dark circular gallery with an open sky slot, brass telescope right of centre and an orbital model on the left. Detail: Telescope sight line toward the open roof. Sound: Slow bearing click and wind.
 
 ## Optional character profiles
 

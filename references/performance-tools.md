@@ -4,7 +4,7 @@ Run the relevant steps automatically during requested production after reference
 
 ## Select a set
 
-Use Lemo's scene and ambience choice and approved environment sheets to choose a compatible set from assets/studio/environments. Available locations are flat (domestic interior), classroom, cafe and street. Combine any with sunrise, day, rain or night. These sixteen combinations use four distinct modeled locations. Rain describes lighting only. Add weather separately when needed.
+Use Lemo's scene and ambience choice and approved environment sheets to choose a compatible set from assets/studio/environments. Use [the twelve locations](story-sets.md) with sunrise, day, rain or night. The four original models and eight locally generated sets support 48 combinations. Rain describes lighting only. Add weather separately when needed.
 
     blender -b --disable-autoexec INPUT.blend --python-exit-code 1 -P scripts/stage_library.py -- cafe sunrise NEW_STAGE.blend
 

@@ -1,6 +1,7 @@
 """Rank Lemo style data locally. No project text leaves the machine."""
 from integrate import HOME, ROOT, SOURCES, ALL
 import argparse, json, re, sys
+from set_catalog import select, CARDS, LOOKS
 
 # These lighting and staging suggestions are original Samik direction.
 PROFILES = {
@@ -20,7 +21,7 @@ PROFILES = {
 def words(s):
     return set(re.findall(r"[a-z0-9]+",s.lower()))-set("a an and or with of on in the for to from by his her is as it at into".split())
 
-def choose(brief, preferred=None):
+def choose(brief, preferred=None, place=None, look=None):
     cards=json.loads((ROOT/"assets/lemo/catalogue.json").read_text("utf8"))
     tokens=words(brief)
     scored=[]
@@ -50,6 +51,7 @@ def choose(brief, preferred=None):
                         reference=str(local) if local.is_file() else
                         f"https://github.com/lemomo-ai/lemo-opuscar/blob/{rev}/styles/{slug}/poster.jpg"))
     return dict(source="Lemo-Opuscar style.json metadata, Lemomo (LemoLab)",candidates=out,
+                physical_set=select(brief,place,look),
                 ambience_anchor=mood,lighting_and_blocking=PROFILES[mood][1],sound=PROFILES[mood][2],
                 fallback=scored[0][0]==0,review="Inspect fit and rights. Preserve the requested geography, time, weather, cast and 3D medium.")
 if __name__=="__main__":
@@ -58,9 +60,11 @@ if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("brief",help="English story, place, time, mood and physical cues")
     ap.add_argument("--style",help="Approved Lemo slug")
+    ap.add_argument("--place",choices=sorted(CARDS))
+    ap.add_argument("--look",choices=LOOKS)
     ap.add_argument("--need",nargs="+",choices=ALL,default=[])
     a=ap.parse_args()
-    result=choose(a.brief,a.style)
+    result=choose(a.brief,a.style,a.place,a.look)
     # Only explicit technical requirements should select production runtimes.
     result["production_tools"]=list(dict.fromkeys(["shots","opus",*a.need]))
     result["after_upload"]=["scripts/fallback.py",*result["production_tools"]]
