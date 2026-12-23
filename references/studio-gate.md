@@ -13,6 +13,8 @@ Run from the Studio root with the production interpreter, Python 3.10+. During i
 
 Use the existing fallback policy for providers. Verify the actual renderer, compiler, licensed fonts, dependencies and target device before production. Check any optional tool selected for the job with its own verification command. The asset check alone cannot qualify a tool. Use the trusted portable ink pipeline for the house look. Preserve originals, work on copies, and inspect earlier frames or approved material when available.
 
+For compatible Studio ink jobs use [memory-aware rendering and recovery](render-recovery.md). Add "ink_queue": true and the required dependencies before preflight. Inspection and release verify the staged frames and metadata.
+
 For an actual new film, prepare job.json in a writable private project directory. Resolve all media paths relative to that file. Use only trusted local files. The example describes the Nella study after solving against its upper counter lip. Replace its values with the real brief, actual object names, timing, approved reference clip and project dependencies. Do not include secrets. A reference is a comparison input, never the candidate itself.
 
 ```json

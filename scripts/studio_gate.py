@@ -86,6 +86,11 @@ def validate(j):
         need(type(j[k]) is int and j[k]>0,'Invalid '+k)
     need(min(j['width'],j['height'])>=1080 and max(j['width'],j['height'])>=1920 and j['fps']>=24,
          'Below Studio resolution or frame rate')
+    if 'ink_queue' in j:
+        need(type(j['ink_queue']) is bool,'ink_queue must be boolean')
+    if j.get('ink_queue'):
+        need(all(name in j.get('dependencies',[]) for name in ('render_scene.py','ink.dll','images.json')),
+             'Pin ink queue renderer, library and seed metadata')
     need(type(j['audio']) is bool and meaningful(j['brief']),'Declare the actual brief and audio requirement')
     need(isinstance(j['shots'],list) and j['shots'],'Empty shot list')
     cursor=1
@@ -224,7 +229,7 @@ def evaluate(job,preflight=False):
              'Inputs changed during checks')
     return dict(job=j,inputs=hashes,tools=versions,assets=assets,shots=result,
                 policy={k:digest(HERE/k) for k in ('studio_gate.py','studio_scene.py','reference_motion.py',
-                        'portrait_check.py','portrait_grade.py','portrait_ink.py','performance.py','secondary_motion.py','strand_contact.py','wardrobe.py')})
+                        'portrait_check.py','portrait_grade.py','portrait_ink.py','performance.py','secondary_motion.py','strand_contact.py','wardrobe.py','render_schedule.py','render_queue.py')})
 
 
 def check_receipt(report,receipt):
@@ -267,6 +272,12 @@ def main():
         print('SCENE CHECKED. Delivery remains on HOLD.',json.dumps(report['shots']))
         return 0
     check_receipt(report,receipt)
+    if report['job'].get('ink_queue'):
+        from render_queue import layout,verify_complete,exclusive
+        key=receipt['fingerprint']
+        root=layout(job,key)
+        with exclusive(root):
+            report['staged_frames']=verify_complete(root,report['job'],key)
     if a.phase=='inspect':
         need(a.report,'Supply --report NEW.json')
         template=dict(fingerprint=fingerprint(report),reviewer='',decision='HOLD',unresolved=[],

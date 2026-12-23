@@ -22,6 +22,8 @@ def vertices(o, dg):
 def audit(scene,job):
     s=scene
     r=s.render
+    if job.get('ink_queue'):
+        require(s.frame_start==1, 'Queued ink production requires a one-based scene')
     require((r.resolution_x,r.resolution_y,r.resolution_percentage)==(job['width'],job['height'],100),
             'Wrong camera raster or reduced render scale')
     require(not r.use_border and r.pixel_aspect_x==r.pixel_aspect_y and s.frame_step==1,

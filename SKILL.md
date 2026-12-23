@@ -37,7 +37,7 @@ Before writing any Flow prompt, silently follow [scene selection and automatic s
 
 ## Portable production
 
-After the guide and before new production, follow [portable production](references/portable-production.md) automatically. Verify the packaged Blender project and cast, use motion_setup.py for motion-dependent work, and schedule full-quality batches with render_schedule.py. Apply fallback and permissions before any download. Keep Flow authentication local to each account. Never substitute a lower-quality render for insufficient hardware.
+After the guide and before new production, follow [portable production](references/portable-production.md) automatically. Verify the packaged Blender project and cast, use motion_setup.py for motion-dependent work, and plan full-quality batches with render_schedule.py. For compatible new ink productions set ink_queue to true before preflight and follow the [recovery instructions](references/render-recovery.md). Run render_queue.py after clearance. Reuse only verified checkpoints, hold on resource limits and never lower settings or replace the chosen renderer to resume. Apply fallback and permissions before any download. Keep Flow authentication local to each account. Never substitute a lower-quality render for insufficient hardware.
 
 ## Default style and reuse
 

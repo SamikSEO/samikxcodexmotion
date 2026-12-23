@@ -1,5 +1,7 @@
 # SamikXCodexmotion
 
+**[Memory-aware rendering and recovery](references/render-recovery.md)** schedules serial Studio ink batches, retries failed batches and resumes verified frames from disk. Production settings and final review stay in place.
+
 **[Studio hair and fabric](references/performance-tools.md)** checks individual Portrait filaments against each other and animated body surfaces. Studio can generate a cape, apron or front overskirt panel and bake it with silk, linen, wool or leather settings.
 
 **[Cinematic environments](references/story-sets.md)** — 12 editable locations with 4 lighting presets each. Studio builds the eight new sets locally on demand. Lite and Universal include all 12 location cards for planning.
