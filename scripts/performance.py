@@ -3,6 +3,11 @@ import bpy,math,numpy as np
 from mathutils import Vector,Quaternion
 from mathutils.bvhtree import BVHTree
 
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from secondary_motion import FABRICS,bake_guides
+
 def coords(block):
     p=np.empty((len(block),3),'f')
     block.foreach_get('co',p.ravel())
@@ -44,47 +49,9 @@ def sculpt(group):
           ('Mentalis','purse','press',region(.009,1.444,.015,.014),(-.0005,-.0017,.0015))]:
             add(label+side,mask[:,None]*[offset[0]*sg,*offset[1:]],a,b)
 
-def dynamics(group,start,end):
-    """Bake damped inertial displacement of hair and collar meshes after body animation."""
-    s=bpy.context.scene
-    rig,_=character(group)
-    targets=[]
-    for o in group.all_objects:
-        hair='delay' in o
-        if not hair and not (o.parent_bone=='Spine2' and o.name.startswith(('Scarf','Collar'))):continue
-        if o.type!='MESH':continue
-        p=coords(o.data.vertices)
-        if not o.data.shape_keys:o.shape_key_add(name='Basis')
-        if 'InertiaX' in o.data.shape_keys.key_blocks:raise ValueError('Use an unbaked copy')
-        mask=np.clip((1.613-p[:,2])/.19,0,1)**2 if hair else np.clip((-p[:,1]-.078)/.076,0,1)**2
-        layers=[]
-        for j,axis in enumerate('XYZ'):
-            k=o.shape_key_add(name='Inertia'+axis,from_mix=False)
-            k.slider_min=-1
-            q=p.copy()
-            q[:,j]+=mask*(.019 if hair else .004)
-            k.data.foreach_set('co',q.ravel())
-            layers.append(k)
-        targets.append((o,hair,layers,Vector(p.mean(0)),Vector(),Vector(),[]))
-    dt=s.render.fps_base/s.render.fps
-    for frame in range(start,end+1):
-        s.frame_set(frame)
-        for o,hair,layers,center,x,v,hist in targets:
-            m=o.matrix_world
-            hist.append(m@center)
-            if len(hist)>2:
-                acc=m.to_3x3().inverted_safe()@((hist[-1]-2*hist[-2]+hist[-3])/(dt*dt))
-                hist.pop(0)
-                w=17+float(o.get('delay',0)) if hair else 26
-                steps=max(6,math.ceil(w*dt*6))
-                for _ in range(steps):
-                    v+=(-acc-x*(w*w)-v*(1.25*w))*(dt/steps)
-                    x+=v*(dt/steps)
-            for j,k in enumerate(layers):
-                k.value=math.tanh(x[j]/(.019 if hair else .004))
-                k.keyframe_insert('value',frame=frame)
-    s.frame_set(start)
-    return len(targets)
+def dynamics(group,start,end,wind=(0,0,0)):
+    character(group)
+    return bake_guides(bpy,group,start,end,wind)
 
 def grip(group,prop,start,end,sides=('Left','Right'),digits=('Index','Middle','Ring','Pinky'),limit=.001):
     """Small angular corrections at distal joints. Requires a blocked near-contact pose."""
@@ -148,24 +115,31 @@ def grip(group,prop,start,end,sides=('Left','Right'),digits=('Index','Middle','R
     if worst>limit*1000:raise ValueError(f'Unresolved pad gap or penetration {worst} mm. Refine wrist or proximal joints.')
     return results
 
-def cloth(panel,pin_group,colliders,start,end):
+def cloth(panel,pin_group,colliders,start,end,fabric="linen"):
     """Simulate a separate subdivided garment panel after its armature modifier."""
-    if panel.type!='MESH' or len(panel.data.vertices)<16 or panel.modifiers.get('Fabric'):
+    mass,tension,shear,bending,air=FABRICS[fabric]
+    if panel.type!="MESH" or end<=start or not panel.data.polygons or any(m.type=='CLOTH' for m in panel.modifiers):
+        raise ValueError('Invalid panel topology, range or existing cloth cache')
+    if len(panel.data.vertices)<16 or panel.modifiers.get('Fabric'):
         raise ValueError('Use a fresh subdivided garment panel')
     idx=panel.vertex_groups[pin_group].index
     weights=[sum(g.weight for g in v.groups if g.group==idx) for v in panel.data.vertices]
     if max(weights)<.5 or min(weights)>.1:raise ValueError('Pin roots and leave free vertices')
     for ob in colliders:
-        if ob==panel:raise ValueError('Separate collider required')
+        if ob==panel or ob.type!='MESH':raise ValueError('Separate collider required')
         if not any(m.type=='COLLISION' for m in ob.modifiers):
             ob.modifiers.new('Body collision','COLLISION')
     mod=panel.modifiers.new('Fabric','CLOTH')
     cfg=mod.settings
-    cfg.quality=8
-    cfg.mass=.18
+    cfg.quality=12
+    cfg.mass=mass
+    cfg.tension_stiffness=tension
+    cfg.compression_stiffness=tension
+    cfg.shear_stiffness=shear
+    mod.collision_settings.collision_quality=6
     cfg.vertex_group_mass=pin_group
-    cfg.bending_stiffness=.45
-    cfg.air_damping=2
+    cfg.bending_stiffness=bending
+    cfg.air_damping=air
     mod.collision_settings.use_collision=True
     mod.collision_settings.distance_min=.004
     mod.collision_settings.use_self_collision=True
@@ -174,9 +148,18 @@ def cloth(panel,pin_group,colliders,start,end):
     mod.point_cache.frame_end=end
     return mod
 
+def bake_panel(panel,mod):
+    cache=mod.point_cache
+    scene=bpy.context.scene
+    scene.frame_set(cache.frame_start)
+    with bpy.context.temp_override(scene=scene,active_object=panel,object=panel,point_cache=cache):
+        result=bpy.ops.ptcache.bake(bake=True)
+    if 'FINISHED' not in result or not cache.is_baked:
+        raise RuntimeError('Cloth bake failed for '+panel.name)
+    scene.frame_set(cache.frame_start)
+
 if __name__=='__main__':
-    import sys,argparse
-    from pathlib import Path
+    import argparse
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('collection')
     p.add_argument('output',type=Path)
@@ -185,6 +168,8 @@ if __name__=='__main__':
     p.add_argument('--side',choices=['Left','Right','both'],default='both')
     p.add_argument('--skip-face',action='store_true')
     p.add_argument('--skip-dynamics',action='store_true')
+    p.add_argument('--wind',type=float,nargs=3,default=(0,0,0))
+    p.add_argument('--panel',nargs=4,metavar=('MESH','PINS','FABRIC','COLLIDER'),action='append',default=[])
     args=p.parse_args(sys.argv[sys.argv.index('--')+1:])
     if args.output.exists() or args.output.suffix!='.blend':p.error('Choose a new .blend')
     if bool(args.prop)!=bool(args.hold):p.error('Specify prop and hold together')
@@ -194,5 +179,11 @@ if __name__=='__main__':
     if args.prop:
         if not s.frame_start<=args.hold[0]<=args.hold[1]<=s.frame_end:p.error('Invalid hold')
         print(grip(g,s.objects[args.prop],*args.hold,sides=('Left','Right') if args.side=='both' else (args.side,)))
-    if not args.skip_dynamics:dynamics(g,s.frame_start,s.frame_end)
+    if not args.skip_dynamics:dynamics(g,s.frame_start,s.frame_end,args.wind)
+    for mesh,pins,fabric,body in args.panel:
+        panel=s.objects[mesh]
+        if panel.name.startswith('Face_and_hands') or 'delay' in panel or panel.name.startswith(('Scarf','Collar')) and panel.parent_bone=='Spine2':
+            p.error('Use separate loose fabric panels')
+        mod=cloth(panel,pins,[s.objects[body]],s.frame_start,s.frame_end,fabric)
+        bake_panel(panel,mod)
     bpy.ops.wm.save_as_mainfile(filepath=str(args.output.resolve()),compress=True)
