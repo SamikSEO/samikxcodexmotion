@@ -10,7 +10,8 @@ for name in CAST:
     s=bpy.context.scene
     group=bpy.data.collections[CAST[name]['collection']]
     rig,face=character(group)
-    spec=dict(actor=name,first=1,last=72,protect=[[18,32]],blinks=[21,58],
+    spec=dict(actor=name,first=1,last=72,protect=[[18,32]],blinks=[21,58],accents=[38],
+              glances=[dict(frame=8,delta=[-.22,.12])],
               beats=[dict(frame=1,intent='listen',look=[0,0]),
                      dict(frame=7,intent='doubt',look=[.8,-.4]),
                      dict(frame=30,intent='surprise',look=[-.75,.5]),
@@ -24,6 +25,11 @@ for name in CAST:
         s.frame_set(f)
         if abs(keys[key].value-expected)>.0001:
             raise ValueError((name,f,key,keys[key].value))
+    s.frame_set(35)
+    peak=keys['raiseL'].value+keys['raiseR'].value
+    s.frame_set(45)
+    if not peak>keys['raiseL'].value+keys['raiseR'].value:
+        raise ValueError('Surprise did not release')
     s.frame_set(69)
     if abs(keys['smileL'].value-keys['smileR'].value)<.01:
         raise ValueError('Lost asymmetric response')

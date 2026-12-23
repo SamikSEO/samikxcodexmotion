@@ -8,6 +8,27 @@ Identify what the actor expected, what changes their understanding and which phy
 
 For Mae, the customer first seems familiar. She notices the key, recognizes the scratch on it, then chooses to return it. Time the glances to the customer, the mark and the customer's hand. Do not change the expression on every word. Choose a blink at an attention shift, not across the reveal.
 
+## Natural facial acting
+
+New Portrait scores default to natural. Preserve existing approved animation. To reproduce older beat sheets set "acting_style": "legacy" on that performer. Never layer a new score over finished capture.
+
+- Start with the thought that changes. Surprise peaks and eases toward a smaller held reaction. Relief and joy soften more slowly. Brow, cheeks, lids and mouth corners release at different strengths. For a sustained change in intention direct a new beat.
+- Omit blinks to allow a blink on a major shift of attention or emotional release. The automatic pass avoids surprise beats. An explicit list replaces the automatic choices, including an empty list to protect an uninterrupted stare. Use deliberate timing for shot boundaries and partner reactions.
+- Use accents sparingly for a stressed word or a listener registering its meaning. Mark the frame of the stress. Brows anticipate it and the lids respond just after. Choose these marks from the recording. The seven mouth controls remain owned by the voice cues.
+- A glance shifts only the eyes, then returns to the main target. Choose a visible reason such as a hand concealing a key. Supply a two-axis delta within ±0.6 and hold in seconds from 0.05 to 0.8. Use ordered, nonoverlapping glances entirely inside the shot. Review alignment through the camera. A long change of focus belongs in a beat.
+
+Optional fields inside one performer for a 72-frame shot at 24 fps
+
+~~~json
+{
+  "acting_style": "natural",
+  "accents": [38],
+  "glances": [{"frame": 8, "delta": [-0.22, 0.12], "hold": 0.16}]
+}
+~~~
+
+A reviewer should be able to identify what the actor noticed before hearing the line. Check that eye focus returns to the partner, the face settles without freezing, the blink leaves the reveal visible and the smile does not snap into speech. Adjust the blocking and repeat the take if needed. Run a fresh Studio preflight after changing the score.
+
 ## Shot data
 
 Save UTF-8 acting.json beside optional voice cue files. The example below is silent. Add each actor to performers with their own profile and timing. Names are case-sensitive. Use the exact imported collection name in collection if Blender renamed it.

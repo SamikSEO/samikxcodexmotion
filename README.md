@@ -1,5 +1,7 @@
 # SamikXCodexmotion
 
+**[Natural facial acting](references/acting-direction.md#natural-facial-acting)** lets new Portrait reactions settle, times blinks to changes of attention and supports eye-only glances and word emphasis.
+
 **[Recorded dialogue validation](references/acting-direction.md#recorded-dialogue-validation)** checks seven mouth controls against isolated speech, then checks voice timing in the candidate mix. Required for declared Studio speakers.
 
 **[Memory-aware rendering and recovery](references/render-recovery.md)** schedules serial Studio ink batches, retries failed batches and resumes verified frames from disk. Production settings and final review stay in place.

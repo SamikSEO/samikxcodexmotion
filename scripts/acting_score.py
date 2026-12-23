@@ -74,6 +74,86 @@ def cue_track(cues, fps, offset, last):
     return track
 
 
+# Sustained expression remaining after the initial reaction, and time to release.
+# Timing is in 24 fps units, irrespective of the working frame rate.
+SETTLE = {
+    'surprise': (.40, 6, 13), 'hurt': (.80, 10, 18), 'joy': (.76, 15, 22),
+    'relief': (.69, 14, 21), 'doubt': (.72, 10, 18), 'regret': (.84, 12, 20),
+    'resolve': (.86, 12, 16), 'search': (.78, 10, 14), 'listen': (.85, 9, 15),
+}
+
+
+def pulse(t, rise, fall):
+    return smooth(1+t/rise)*smooth(1-t/fall)
+
+
+def blink_plan(spec, fps):
+    if 'blinks' in spec:
+        return spec['blinks']
+    # Use a change of thought, never a periodic timer or a blink over a reveal.
+    frames=[]
+    beats=spec['beats']
+    for before,after in zip(beats,beats[1:]):
+        shift=sum((a-b)**2 for a,b in zip(before['look'],after['look']))
+        release=after['intent'] in ('relief','regret') and before['intent']!=after['intent']
+        if after['intent']=='surprise' or not (release or shift>.95):
+            continue
+        f=after['frame']+round(fps/12) if release else after['frame']
+        if (f-spec['first']>=fps*.4 and spec['last']-f>=fps*.2
+                and (not frames or f-frames[-1]>=fps*1.6)
+                and all(abs(b['frame']-f)>fps*.25 for b in beats if b['intent']=='surprise')):
+            frames.append(f)
+    return frames
+
+
+def acting_details(spec, f, index, scale, bias, face, speaking):
+    # Release gradually into the next beat, even when interrupted mid-reaction.
+    beats=spec['beats']
+    release=0.
+    for i in range(index,-1,-1):
+        if i<index and (f-beats[i+1]['frame'])*scale>=5:
+            break
+        b=beats[i]
+        floor,hold,duration=SETTLE.get(b['intent'],(1,0,1))
+        elapsed=(f-b['frame'])*scale
+        tail=1 if i==index else 1-smooth((f-beats[i+1]['frame'])*scale/5)
+        release+=(1-floor)*smooth((elapsed-hold)/duration)*tail
+    # Word emphasis belongs to the upper face, not to the phoneme channels.
+    accents=spec.get('accents',[])
+    emphasis=max((pulse((f-a)*scale+1,3,6) for a in accents),default=0.)
+    focus=max((pulse((f-a)*scale-1,2,5) for a in accents),default=0.)
+    for side,sign in [('L',1),('R',-1)]:
+        amplitude=1+sign*bias
+        face['raise'+side]=min(1,face['raise'+side]*(1-release)+.13*amplitude*emphasis)
+        face['lower'+side]*=1-.6*release
+        face['arch'+side]=face['raise'+side]-.65*face['lower'+side]
+        face['cheek'+side]*=1-.85*release
+        face['smile'+side]*=1-.75*release
+        face['frown'+side]*=1-.5*release
+        face['squint'+side]=min(1,face['squint'+side]*(1-.6*release)
+                              +.12*face['cheek'+side]+.045*amplitude*focus)
+    for key in ('innerBrow','strain','lift'):
+        face[key]*=1-.6*release
+    if not speaking:
+        face['jawOpen']*=1-release
+        face['press']*=1-.5*release
+    # Let the lids follow downward focus. A full blink remains a complete seal.
+    follow=.12*max(0.,-face['gazeY'])
+    for key in ('blinkL','blinkR','close','irisClose'):
+        face[key]+=(1-face[key])*follow
+    for key in ('gazeX','gazeY'):
+        face[key]*=1-follow
+    # A directed glance leaves the head and torso on the main target.
+    for glance in spec.get('glances',[]):
+        t=(f-glance['frame'])*scale
+        hold=glance.get('hold',.16)*24
+        mix=smooth(t/2)*smooth((hold+5-t)/3)
+        if mix:
+            for key,delta in zip(('gazeX','gazeY'),glance['delta']):
+                visible=1-face['irisClose']
+                face[key]=max(-visible,min(visible,face[key]+visible*delta*mix))
+
+
 def score(spec,fps,cues=()):
     name=spec['actor']
     delay,bias,follow,weight,period=PROFILES[name]
@@ -93,13 +173,30 @@ def score(spec,fps,cues=()):
     locks=spec.get('protect',[])
     if any(not first<=a<=b<=last for a,b in locks):
         raise ValueError('Invalid protected interval')
-    blinks=spec.get('blinks',[])
-    if any(not first<f<last for f in blinks):
+    natural=spec.get('acting_style','natural')=='natural'
+    if spec.get('acting_style','natural') not in ('natural','legacy'):
+        raise ValueError('Unknown acting style')
+    blinks=blink_plan(spec,fps) if natural else spec.get('blinks',[])
+    accents=spec.get('accents',[])
+    if any(type(a) is not int or not first<=a<=last for a in accents):
+        raise ValueError('Accent outside the shot')
+    end=first
+    for glance in spec.get('glances',[]):
+        start=glance['frame']
+        if (type(start) is not int or not end<=start<last or len(glance['delta'])!=2
+                or not all(-.6<=v<=.6 for v in glance['delta'])
+                or not .05<=glance.get('hold',.16)<=.8):
+            raise ValueError('Invalid or overlapping glance')
+        end=start+(glance.get('hold',.16)+5/24)*fps
+        if end>last:
+            raise ValueError('Glance must settle before cut')
+    if any(type(f) is not int or not first<f<last for f in blinks):
         raise ValueError('Blink outside shot')
     offset=spec.get('speech_first',first)
     if type(offset) is not int or not first<=offset<=last:
         raise ValueError('Bad speech offset')
     speech=cue_track(cues,fps,offset,last)
+    speech_bounds=(min(speech),max(speech)) if speech else ()
     scale=24/fps
     # Interrupted beats start where the previous response actually reached.
     channels={}
@@ -128,7 +225,8 @@ def score(spec,fps,cues=()):
         brow=response('rise',raise_*intensity,1,3 if fast else 6)
         strain=response('strain',knit*intensity,2,6)
         tension=response('lid',lid*intensity,1,7)
-        blink=max((smooth(((f-b)*scale+2)/2)*smooth((3.5-(f-b)*scale)/3.5)
+        reopen=3.5+1.4*bias if natural else 3.5
+        blink=max((smooth(((f-b)*scale+2)/2)*smooth((reopen-(f-b)*scale)/reopen)
                    for b in blinks),default=0.)
         close=blink+(1-blink)*tension
         face=dict(blinkL=close,blinkR=close,innerBrow=strain,close=close,irisClose=close,
@@ -151,6 +249,14 @@ def score(spec,fps,cues=()):
             face.update(speech[f])
             for key in ('smileL','smileR','frownL','frownR'):
                 face[key]*=.28
+        if natural:
+            acting_details(spec,f,index,scale,bias,face,f in speech)
+            # Ease the mouth corners into speech without altering the seven voice controls.
+            if speech and f not in speech:
+                gap=min(abs(f-edge) for edge in speech_bounds)*scale
+                if gap<4:
+                    for key in ('smileL','smileR','frownL','frownR'):
+                        face[key]*=.28+.72*smooth(gap/4)
         guard=min((smooth(max(a-f,f-b,0)*scale/5) for a,b in locks),default=1.)
         breath=sin(2*pi*time/(24*period))*smooth(time/8)
         settle=response('weight',lean*intensity,delay+3,13)
