@@ -1,5 +1,7 @@
 # SamikXCodexmotion
 
+**[Portrait anatomy](references/performance-tools.md#portrait-anatomy)** adds 32 pose-driven corrective shapes to new working copies. The hands and fitted clothing respond to joint bends while the original rig and identity remain intact.
+
 **[Natural facial acting](references/acting-direction.md#natural-facial-acting)** lets new Portrait reactions settle, times blinks to changes of attention and supports eye-only glances and word emphasis.
 
 **[Recorded dialogue validation](references/acting-direction.md#recorded-dialogue-validation)** checks seven mouth controls against isolated speech, then checks voice timing in the candidate mix. Required for declared Studio speakers.

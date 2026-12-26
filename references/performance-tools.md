@@ -35,6 +35,16 @@ Omit --prop and --hold when there is no grip. Use --side Left or --side Right fo
   Wind is optional constant world acceleration in scene units per second squared for locks and collars only. Use Blender force fields for loose panels. Repeat --panel for independent panels. Choose silk, linen, wool or leather as a starting point. The command bakes native cloth with self-collision and checks cache status. Reopen the working copy and verify playback, pinned seams, drape, contacts and settling before final approval. Rebake after any timing, topology or collider change. If the required panel is missing, prepare it before proceeding.
 - Run blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/check_secondary.py to check motion and swatches in memory. Run the same command with scripts/check_wardrobe.py for strand contacts and generated garments. Neither check approves a shot visually.
 
+## Portrait anatomy
+
+The performance.py command now adds 32 bone-driven shape keys automatically. Run it on an independent Portrait copy after blocking and before final grip and fabric work. Use --skip-anatomy only for an existing approved layer or a different rig with equivalent reviewed anatomy. Rebuild from a fresh working copy when changing topology or rest proportions.
+
+- Each hand gets two knuckle regions per digit, tapered extensor ridges for the four fingers and wrist contour support. The masks exclude all vertices with positive distal finger or head weights. Grip and facial checks still apply.
+- The fitted wardrobe responds over each shoulder, upper arm, elbow, hip and knee. These shapes follow joint swing and exclude pure axial twist. The combined local offsets are capped at 2.8 mm on the hands and 6 mm on fitted clothing in the metre-scale rest model. They do not alter bone lengths, motion curves or character proportions.
+- Use the approved reference sheet to judge proportions. Review flexion, extension, silhouette, sleeves, knee direction, support foot, finger contact and the weight shift at the actual camera angle. Correct blocked motion and skinning when necessary. Hold on clipping, collapsed joints, inflated contours or sliding contact. Preserve drivers or bake them when transferring to another renderer.
+
+Run blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/check_anatomy.py to exercise the cast in memory. This checks geometry and drivers without rendering. It cannot approve visual realism.
+
 ## Compare actual shots
 
 Use the real reference and a matching action interval. Align by action onset. Select an unobstructed normalized x y width height region when captions or unrelated motion interfere. Use constant frame rate sources. Compare asynchronously recorded clips by elapsed seconds.

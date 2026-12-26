@@ -9,6 +9,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from secondary_motion import FABRICS,bake_guides
 from wardrobe import PATTERNS,create_panel
 from strand_contact import contacts
+from anatomy import build as build_anatomy
 
 def coords(block):
     p=np.empty((len(block),3),'f')
@@ -19,6 +20,11 @@ def character(group):
     rig,=[o for o in group.all_objects if o.type=='ARMATURE']
     face=next(o for o in group.all_objects if o.name.startswith('Face_and_hands'))
     return rig,face
+
+def anatomy(group):
+    rig,skin=character(group)
+    suit,=[o for o in group.all_objects if o.name.startswith('Wardrobe')]
+    return build_anatomy(rig,skin,suit)
 
 def sculpt(group):
     """Add muscle-region correctives driven by combinations of existing face shapes."""
@@ -168,6 +174,7 @@ if __name__=='__main__':
     p.add_argument('--prop')
     p.add_argument('--hold',type=int,nargs=2)
     p.add_argument('--side',choices=['Left','Right','both'],default='both')
+    p.add_argument('--skip-anatomy',action='store_true')
     p.add_argument('--skip-face',action='store_true')
     p.add_argument('--skip-dynamics',action='store_true')
     p.add_argument('--garment',choices=PATTERNS)
@@ -180,6 +187,7 @@ if __name__=='__main__':
     s=bpy.context.scene
     g=bpy.data.collections[args.collection]
     if not args.skip_face:sculpt(g)
+    if not args.skip_anatomy:print("Anatomy controls",anatomy(g))
     if args.prop:
         if not s.frame_start<=args.hold[0]<=args.hold[1]<=s.frame_end:p.error('Invalid hold')
         print(grip(g,s.objects[args.prop],*args.hold,sides=('Left','Right') if args.side=='both' else (args.side,)))
